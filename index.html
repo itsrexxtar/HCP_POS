@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Kamal Ashraf (itsRexxtaR) — Software & Web Developer | Operations & E-Commerce Specialist</title>
-  <meta name="description" content="Official interactive portfolio of Kamal Ashraf (itsRexxtaR) — Multi-disciplinary Software & Web Developer, Retail Pharmacy Operations & POS Manager, International E-Commerce Consultant, Agribusiness Manager, and Mobile Hardware Specialist." />
+  <meta name="description" content="Official interactive portfolio of Kamal Ashraf (itsRexxtaR) — Multi-disciplinary Software & Web Developer, Retail Pharmacy Operations & POS Manager, International E-Commerce Consultant, Agribusiness Manager, and Mobile Application Developer." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -12,48 +12,99 @@
     :root {
       --bg-primary: #060b09;
       --bg-secondary: #0b1410;
-      --glass-bg: rgba(14, 26, 20, 0.68);
-      --glass-bg-hover: rgba(20, 38, 29, 0.85);
-      --glass-border: rgba(16, 185, 129, 0.22);
-      --glass-border-strong: rgba(16, 185, 129, 0.52);
+      --glass-bg: rgba(14, 26, 20, 0.72);
+      --glass-bg-hover: rgba(20, 38, 29, 0.88);
+      --glass-border: rgba(16, 185, 129, 0.24);
+      --glass-border-strong: rgba(16, 185, 129, 0.55);
       --accent: #10b981;
       --accent-dark: #008000;
-      --accent-glow: rgba(16, 185, 129, 0.28);
+      --accent-glow: rgba(16, 185, 129, 0.32);
       --accent-secondary: #38bdf8;
+      --cursor-ring: #10b981;
+      --cursor-core: #38bdf8;
       --text-primary: #f1f5f9;
       --text-secondary: #cbd5e1;
       --text-muted: #94a3b8;
-      --shadow-card: 0 18px 45px rgba(0, 0, 0, 0.55);
+      --shadow-card: 0 18px 45px rgba(0, 0, 0, 0.58);
       --radius-lg: 20px;
       --radius-md: 12px;
       --radius-sm: 8px;
-      --transition: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+      --transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
     body.theme-cyan {
       --bg-primary: #050a12;
       --bg-secondary: #0a1322;
-      --glass-bg: rgba(13, 24, 42, 0.7);
-      --glass-bg-hover: rgba(20, 36, 62, 0.86);
-      --glass-border: rgba(56, 189, 248, 0.24);
-      --glass-border-strong: rgba(56, 189, 248, 0.55);
+      --glass-bg: rgba(13, 24, 42, 0.72);
+      --glass-bg-hover: rgba(20, 36, 62, 0.88);
+      --glass-border: rgba(56, 189, 248, 0.26);
+      --glass-border-strong: rgba(56, 189, 248, 0.58);
       --accent: #38bdf8;
       --accent-dark: #0284c7;
-      --accent-glow: rgba(56, 189, 248, 0.28);
-      --accent-secondary: #10b981;
+      --accent-glow: rgba(56, 189, 248, 0.32);
+      --accent-secondary: #a855f7;
+      --cursor-ring: #38bdf8;
+      --cursor-core: #f472b6;
     }
 
     body.theme-gold {
       --bg-primary: #0c0a06;
       --bg-secondary: #16120b;
-      --glass-bg: rgba(28, 23, 14, 0.72);
+      --glass-bg: rgba(28, 23, 14, 0.74);
       --glass-bg-hover: rgba(42, 34, 20, 0.88);
-      --glass-border: rgba(245, 158, 11, 0.25);
-      --glass-border-strong: rgba(245, 158, 11, 0.55);
+      --glass-border: rgba(245, 158, 11, 0.26);
+      --glass-border-strong: rgba(245, 158, 11, 0.58);
       --accent: #f59e0b;
       --accent-dark: #b45309;
-      --accent-glow: rgba(245, 158, 11, 0.28);
+      --accent-glow: rgba(245, 158, 11, 0.32);
       --accent-secondary: #10b981;
+      --cursor-ring: #f59e0b;
+      --cursor-core: #fef08a;
+    }
+
+    body.theme-violet {
+      --bg-primary: #090512;
+      --bg-secondary: #120b24;
+      --glass-bg: rgba(24, 15, 46, 0.74);
+      --glass-bg-hover: rgba(36, 22, 68, 0.88);
+      --glass-border: rgba(168, 85, 247, 0.26);
+      --glass-border-strong: rgba(168, 85, 247, 0.58);
+      --accent: #a855f7;
+      --accent-dark: #6b21a8;
+      --accent-glow: rgba(168, 85, 247, 0.32);
+      --accent-secondary: #38bdf8;
+      --cursor-ring: #c084fc;
+      --cursor-core: #22d3ee;
+    }
+
+    body.theme-crimson {
+      --bg-primary: #110508;
+      --bg-secondary: #1d0a0f;
+      --glass-bg: rgba(36, 13, 19, 0.74);
+      --glass-bg-hover: rgba(54, 19, 28, 0.88);
+      --glass-border: rgba(244, 63, 94, 0.26);
+      --glass-border-strong: rgba(244, 63, 94, 0.58);
+      --accent: #f43f5e;
+      --accent-dark: #be123c;
+      --accent-glow: rgba(244, 63, 94, 0.32);
+      --accent-secondary: #fbbf24;
+      --cursor-ring: #fb7185;
+      --cursor-core: #fde047;
+    }
+
+    body.theme-teal {
+      --bg-primary: #040d0e;
+      --bg-secondary: #08191b;
+      --glass-bg: rgba(10, 31, 34, 0.74);
+      --glass-bg-hover: rgba(16, 46, 51, 0.88);
+      --glass-border: rgba(20, 184, 166, 0.26);
+      --glass-border-strong: rgba(20, 184, 166, 0.58);
+      --accent: #14b8a6;
+      --accent-dark: #0f766e;
+      --accent-glow: rgba(20, 184, 166, 0.32);
+      --accent-secondary: #818cf8;
+      --cursor-ring: #2dd4bf;
+      --cursor-core: #a5b4fc;
     }
 
     * {
@@ -63,7 +114,6 @@
     }
 
     html {
-      scroll-behavior: smooth;
       font-size: 16px;
     }
 
@@ -75,7 +125,111 @@
       overflow-x: hidden;
       min-height: 100vh;
       position: relative;
-      transition: background-color 0.4s ease;
+      transition: background-color 0.45s ease;
+    }
+
+    /* Custom Unique Animated Cursor (Desktop Pointer Devices) */
+    @media (hover: hover) and (pointer: fine) {
+      body, a, button, .skill-pill, .contact-chip, .exp-header, select {
+        cursor: none !important;
+      }
+      input, textarea {
+        cursor: text !important;
+      }
+    }
+
+    #custom-cursor-outer {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 38px;
+      height: 38px;
+      border-radius: 38% 62% 63% 37% / 41% 44% 56% 59%;
+      border: 2px solid var(--cursor-ring);
+      background: radial-gradient(circle, var(--accent-glow), transparent 70%);
+      box-shadow: 0 0 18px var(--accent-glow), inset 0 0 10px var(--accent-glow);
+      pointer-events: none;
+      z-index: 9999;
+      transform: translate(-50%, -50%);
+      transition: width 0.22s ease, height 0.22s ease, border-radius 0.3s ease, background 0.22s ease, opacity 0.2s ease;
+      animation: liquidMorph 4.5s ease-in-out infinite alternate;
+      display: none;
+    }
+
+    #custom-cursor-inner {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--cursor-core), #ffffff);
+      box-shadow: 0 0 14px var(--cursor-core), 0 0 24px var(--cursor-ring);
+      pointer-events: none;
+      z-index: 10000;
+      transform: translate(-50%, -50%);
+      transition: width 0.18s ease, height 0.18s ease, opacity 0.2s ease;
+      display: none;
+    }
+
+    #custom-cursor-outer.cursor-hover {
+      width: 56px;
+      height: 56px;
+      border-color: var(--cursor-core);
+      background: radial-gradient(circle, rgba(255,255,255,0.16), var(--accent-glow) 65%, transparent 80%);
+    }
+
+    #custom-cursor-inner.cursor-hover {
+      width: 13px;
+      height: 13px;
+    }
+
+    #custom-cursor-outer.cursor-click {
+      width: 26px;
+      height: 26px;
+    }
+
+    @keyframes liquidMorph {
+      0% { border-radius: 38% 62% 63% 37% / 41% 44% 56% 59%; }
+      50% { border-radius: 60% 40% 34% 66% / 58% 62% 38% 42%; }
+      100% { border-radius: 45% 55% 68% 32% / 36% 52% 48% 64%; }
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      #custom-cursor-outer, #custom-cursor-inner {
+        display: block;
+      }
+    }
+
+    /* Liquid Wave Transition Overlay for Header Navigation */
+    #liquid-scroll-wave {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 950;
+      opacity: 0;
+      background: radial-gradient(circle at var(--wave-x, 50%) var(--wave-y, 0%), var(--accent-glow), transparent 65%);
+      transition: opacity 0.45s ease;
+    }
+
+    #liquid-scroll-wave.flowing {
+      opacity: 1;
+      animation: liquidFlowRipple 1.15s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    @keyframes liquidFlowRipple {
+      0% {
+        clip-path: circle(0% at var(--wave-x, 50%) 0%);
+        opacity: 0.85;
+      }
+      55% {
+        clip-path: circle(85% at var(--wave-x, 50%) 45%);
+        opacity: 0.45;
+      }
+      100% {
+        clip-path: circle(140% at var(--wave-x, 50%) 100%);
+        opacity: 0;
+      }
     }
 
     /* Animated Canvas & Ambient Aurora */
@@ -123,7 +277,7 @@
       position: sticky;
       top: 0;
       z-index: 1000;
-      background: rgba(6, 11, 9, 0.82);
+      background: rgba(6, 11, 9, 0.84);
       backdrop-filter: blur(18px);
       -webkit-backdrop-filter: blur(18px);
       border-bottom: 1px solid var(--glass-border);
@@ -131,7 +285,7 @@
     }
 
     .nav-container {
-      max-width: 1240px;
+      max-width: 1260px;
       margin: 0 auto;
       display: flex;
       align-items: center;
@@ -175,15 +329,15 @@
     nav.nav-links {
       display: flex;
       align-items: center;
-      gap: 0.35rem;
+      gap: 0.3rem;
     }
 
     nav.nav-links a {
       color: var(--text-secondary);
       text-decoration: none;
-      font-size: 0.88rem;
+      font-size: 0.86rem;
       font-weight: 500;
-      padding: 0.5rem 0.85rem;
+      padding: 0.5rem 0.8rem;
       border-radius: var(--radius-sm);
       transition: var(--transition);
     }
@@ -191,7 +345,7 @@
     nav.nav-links a:hover,
     nav.nav-links a.active {
       color: var(--text-primary);
-      background: rgba(255, 255, 255, 0.06);
+      background: rgba(255, 255, 255, 0.07);
       box-shadow: inset 0 0 0 1px var(--glass-border);
     }
 
@@ -199,6 +353,7 @@
       display: flex;
       align-items: center;
       gap: 0.5rem;
+      position: relative;
     }
 
     .icon-btn {
@@ -221,6 +376,75 @@
       border-color: var(--accent);
       background: var(--glass-bg-hover);
       transform: translateY(-1px);
+    }
+
+    /* FX Dropdown Menu */
+    .fx-dropdown-wrapper {
+      position: relative;
+    }
+
+    .fx-dropdown-menu {
+      position: absolute;
+      top: calc(100% + 10px);
+      right: 0;
+      width: 270px;
+      max-height: 75vh;
+      overflow-y: auto;
+      background: rgba(10, 19, 15, 0.96);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid var(--glass-border-strong);
+      border-radius: var(--radius-md);
+      padding: 0.55rem;
+      box-shadow: 0 22px 50px rgba(0, 0, 0, 0.8);
+      display: none;
+      flex-direction: column;
+      gap: 0.28rem;
+      z-index: 1500;
+    }
+
+    .fx-dropdown-menu.open {
+      display: flex;
+      animation: fadeIn 0.2s ease;
+    }
+
+    .fx-dropdown-header {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      padding: 0.35rem 0.6rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      margin-bottom: 0.2rem;
+    }
+
+    .fx-option {
+      background: transparent;
+      border: 1px solid transparent;
+      color: var(--text-secondary);
+      text-align: left;
+      padding: 0.5rem 0.68rem;
+      border-radius: 7px;
+      font-size: 0.81rem;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: var(--transition);
+      font-family: inherit;
+    }
+
+    .fx-option:hover {
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--text-primary);
+      border-color: var(--glass-border);
+    }
+
+    .fx-option.active {
+      background: linear-gradient(135deg, var(--accent-dark), var(--accent));
+      color: #fff;
+      font-weight: 600;
     }
 
     .mobile-menu-btn {
@@ -260,7 +484,7 @@
 
     /* Container & Sections */
     .container {
-      max-width: 1240px;
+      max-width: 1260px;
       margin: 0 auto;
       padding: 0 1.5rem;
     }
@@ -563,7 +787,7 @@
     /* Competencies Grid */
     .skills-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
       gap: 1.35rem;
     }
 
@@ -799,7 +1023,7 @@
     .modal-backdrop {
       position: fixed;
       inset: 0;
-      background: rgba(2, 6, 4, 0.82);
+      background: rgba(2, 6, 4, 0.84);
       backdrop-filter: blur(10px);
       -webkit-backdrop-filter: blur(10px);
       z-index: 2000;
@@ -824,12 +1048,12 @@
       background: #0b1510;
       border: 1px solid var(--glass-border-strong);
       border-radius: var(--radius-lg);
-      max-width: 720px;
+      max-width: 780px;
       width: 100%;
-      max-height: 88vh;
+      max-height: 90vh;
       overflow-y: auto;
       padding: 2rem;
-      box-shadow: 0 25px 70px rgba(0, 0, 0, 0.8);
+      box-shadow: 0 25px 70px rgba(0, 0, 0, 0.85);
       position: relative;
       animation: slideUp 0.25s ease;
     }
@@ -859,6 +1083,32 @@
     .modal-close:hover {
       background: var(--accent);
       color: #fff;
+    }
+
+    /* CV Format Selection Cards */
+    .cv-choice-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+      margin-top: 1.1rem;
+    }
+
+    .cv-choice-card {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--glass-border-strong);
+      border-radius: var(--radius-md);
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.85rem;
+      transition: var(--transition);
+    }
+
+    .cv-choice-card:hover {
+      background: rgba(255, 255, 255, 0.07);
+      border-color: var(--accent);
+      transform: translateY(-2px);
     }
 
     /* Interactive Demo Widget inside Modal */
@@ -992,7 +1242,7 @@
     }
 
     /* Responsive Media Queries */
-    @media (max-width: 960px) {
+    @media (max-width: 980px) {
       .hero-grid {
         grid-template-columns: 1fr;
       }
@@ -1021,33 +1271,16 @@
         padding: 1.4rem;
       }
     }
-
-    @media print {
-      #bg-canvas, .ambient-aurora, header.navbar, #back-to-top, #toast, .btn, .filter-bar, .nav-controls {
-        display: none !important;
-      }
-      body {
-        background: #fff !important;
-        color: #111 !important;
-      }
-      .glass-card {
-        background: #fff !important;
-        border: 1px solid #ccc !important;
-        box-shadow: none !important;
-        color: #111 !important;
-        break-inside: avoid;
-      }
-      .section-title, h1, h3, h4, .exp-title, .edu-degree {
-        color: #000 !important;
-        -webkit-text-fill-color: #000 !important;
-      }
-      .project-list li, .hero-summary, .client-card p {
-        color: #222 !important;
-      }
-    }
   </style>
 </head>
 <body>
+  <!-- Custom Animated Liquid Cursor -->
+  <div id="custom-cursor-outer"></div>
+  <div id="custom-cursor-inner"></div>
+
+  <!-- Liquid Wave Scroll Ripple -->
+  <div id="liquid-scroll-wave"></div>
+
   <div id="scroll-progress"></div>
   <canvas id="bg-canvas"></canvas>
   <div class="ambient-aurora"></div>
@@ -1055,7 +1288,7 @@
   <!-- Navigation Header -->
   <header class="navbar">
     <div class="nav-container">
-      <a href="#top" class="brand-logo">
+      <a href="#top" class="brand-logo" data-liquid-scroll="#top">
         <div class="brand-badge">KA</div>
         <div>
           KAMAL ASHRAF
@@ -1064,19 +1297,38 @@
       </a>
 
       <nav class="nav-links" aria-label="Primary Navigation">
-        <a href="#about">Summary</a>
-        <a href="#skills">Competencies</a>
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
-        <a href="#clients">Global Clients</a>
-        <a href="#education">Education</a>
-        <a href="#certifications">Certifications</a>
+        <a href="#about" data-liquid-scroll="#about">Summary</a>
+        <a href="#skills" data-liquid-scroll="#skills">Competencies</a>
+        <a href="#projects" data-liquid-scroll="#projects">Projects</a>
+        <a href="#experience" data-liquid-scroll="#experience">Experience</a>
+        <a href="#clients" data-liquid-scroll="#clients">Global Clients</a>
+        <a href="#education" data-liquid-scroll="#education">Education</a>
+        <a href="#certifications" data-liquid-scroll="#certifications">Certifications</a>
       </nav>
 
       <div class="nav-controls">
-        <button class="icon-btn" id="toggle-anim-btn" title="Toggle Background Animation" onclick="toggleAnimation()">
-          ✨ <span id="anim-label">FX: ON</span>
-        </button>
+        <!-- FX Dropdown Selector with 11 Particle Styles -->
+        <div class="fx-dropdown-wrapper">
+          <button class="icon-btn" id="fx-menu-trigger" title="Select Background Animation Style" onclick="toggleFxDropdown(event)">
+            ✨ <span id="fx-current-label">FX: Constellation</span> ▾
+          </button>
+          <div class="fx-dropdown-menu" id="fx-dropdown-menu" role="menu">
+            <div class="fx-dropdown-header">Select Background FX (11 Modes)</div>
+            <button class="fx-option active" data-fx="constellation" onclick="setFxMode('constellation', 'Constellation')">1. Neural Constellation</button>
+            <button class="fx-option" data-fx="matrix" onclick="setFxMode('matrix', 'Cyber Matrix')">2. Cyber Matrix Rain</button>
+            <button class="fx-option" data-fx="starfield" onclick="setFxMode('starfield', 'Warp Starfield')">3. Warp Speed Starfield</button>
+            <button class="fx-option" data-fx="bubbles" onclick="setFxMode('bubbles', 'Liquid Orbs')">4. Liquid Glass Orbs</button>
+            <button class="fx-option" data-fx="waves" onclick="setFxMode('waves', 'Aurora Waves')">5. Harmonic Sine Waves</button>
+            <button class="fx-option" data-fx="dna" onclick="setFxMode('dna', 'DNA Helix')">6. Quantum DNA Helix</button>
+            <button class="fx-option" data-fx="hexgrid" onclick="setFxMode('hexgrid', 'Hex Pulse')">7. Hexagonal Cyber Grid</button>
+            <button class="fx-option" data-fx="fireflies" onclick="setFxMode('fireflies', 'Fireflies')">8. Bioluminescent Fireflies</button>
+            <button class="fx-option" data-fx="circuit" onclick="setFxMode('circuit', 'PCB Traces')">9. Microchip Circuit Traces</button>
+            <button class="fx-option" data-fx="vortex" onclick="setFxMode('vortex', 'Spiral Vortex')">10. Gravity Galaxy Vortex</button>
+            <button class="fx-option" data-fx="geometric" onclick="setFxMode('geometric', 'Geo Polygons')">11. Floating Geo Polygons</button>
+            <button class="fx-option" data-fx="off" onclick="setFxMode('off', 'OFF')">0. Disable Animation</button>
+          </div>
+        </div>
+
         <button class="icon-btn" id="cycle-theme-btn" title="Switch Accent Theme" onclick="cycleTheme()">
           🎨 Theme
         </button>
@@ -1087,13 +1339,13 @@
     </div>
 
     <div class="mobile-drawer" id="mobile-drawer">
-      <a href="#about" onclick="closeMobileMenu()">Professional Summary</a>
-      <a href="#skills" onclick="closeMobileMenu()">Core Competencies</a>
-      <a href="#projects" onclick="closeMobileMenu()">Key Software & Engineering Projects</a>
-      <a href="#experience" onclick="closeMobileMenu()">Professional Experience</a>
-      <a href="#clients" onclick="closeMobileMenu()">International Client Projects (8)</a>
-      <a href="#education" onclick="closeMobileMenu()">Education</a>
-      <a href="#certifications" onclick="closeMobileMenu()">Certifications & References</a>
+      <a href="#about" data-liquid-scroll="#about" onclick="closeMobileMenu()">Professional Summary</a>
+      <a href="#skills" data-liquid-scroll="#skills" onclick="closeMobileMenu()">Core Competencies</a>
+      <a href="#projects" data-liquid-scroll="#projects" onclick="closeMobileMenu()">Key Software &amp; Engineering Projects</a>
+      <a href="#experience" data-liquid-scroll="#experience" onclick="closeMobileMenu()">Professional Experience</a>
+      <a href="#clients" data-liquid-scroll="#clients" onclick="closeMobileMenu()">International Client Case Studies</a>
+      <a href="#education" data-liquid-scroll="#education" onclick="closeMobileMenu()">Education &amp; Certifications</a>
+      <a href="#certifications" data-liquid-scroll="#certifications" onclick="closeMobileMenu()">Additional Info &amp; References</a>
     </div>
   </header>
 
@@ -1105,27 +1357,27 @@
           <div>
             <div class="status-pill">
               <span class="status-dot"></span>
-              <span>Available for Software Engineering, POS Architecture & Global Web Consulting</span>
+              <span>Available for Software Engineering, POS Architecture &amp; Global Web Consulting</span>
             </div>
             <h1>Hi, I'm <span class="highlight">Kamal Ashraf</span></h1>
             <div class="hero-roles">
-              <span id="typed-role">Software & Web Developer</span><span class="typing-cursor"></span>
+              <span id="typed-role">Software &amp; Web Developer</span><span class="typing-cursor"></span>
             </div>
             <p class="hero-summary">
-              Multi-disciplinary Software &amp; Web Developer, Retail Pharmacy Operations &amp; POS Manager, International E-Commerce Consultant, Agribusiness Manager, and Mobile Hardware Specialist with <strong>7+ years of experience</strong>. Proven track record architecting offline-first Windows POS systems (Python, PyQt6, SQLite WAL) engineered for low-RAM environments, migrating legacy enterprise SQL Server databases, managing daily pharmacy operations and inventory, and delivering full-cycle web, e-commerce, social media, and brand design solutions for international clients across North America, Europe, and Australia. Combines strong computer science fundamentals with postgraduate analytical research, hands-on hardware diagnostics, and practical operational leadership.
+              Multi-disciplinary Software &amp; Web Developer, Retail Pharmacy Operations &amp; POS Manager, International E-Commerce Consultant, Agribusiness Manager, and Android Application Developer with <strong>7+ years of experience</strong>. Proven track record architecting offline-first Windows POS systems (Python, PyQt6, SQLite WAL) engineered for low-RAM environments, migrating legacy enterprise SQL Server databases, building native Android utilities, managing daily pharmacy operations and inventory, and delivering full-cycle web, e-commerce, social media, and brand design solutions for multiple international clients across North America, Europe, and Australia. Combines strong computer science fundamentals with postgraduate analytical research and practical operational leadership.
             </p>
 
             <div class="btn-group">
-              <a href="#projects" class="btn btn-primary">🚀 Explore Engineering Projects</a>
-              <a href="#clients" class="btn btn-secondary">🌍 8 Global Client Case Studies</a>
+              <a href="#projects" data-liquid-scroll="#projects" class="btn btn-primary">🚀 Explore Engineering Projects</a>
+              <a href="#clients" data-liquid-scroll="#clients" class="btn btn-secondary">🌍 Global Client Case Studies</a>
               <button class="btn btn-secondary" onclick="openContactModal('General Project / Hiring Inquiry')">✉️ Contact / Hire Me</button>
-              <button class="btn btn-secondary" onclick="openResumeModal()">📄 Full CV &amp; Print View</button>
+              <button class="btn btn-secondary" onclick="openResumeModal()">📄 Full CV &amp; Print Preview</button>
             </div>
 
             <div class="contact-strip">
               <span class="contact-chip" onclick="copyText('Chishtian, Punjab, Pakistan', 'Location copied!')">📍 Chishtian, Punjab, Pakistan</span>
               <button class="contact-chip" onclick="copyText('+92-346-177-1158', 'Phone number copied!')">📞 +92-346-177-1158</button>
-              <button class="contact-chip" onclick="copyText('officialitsrexxtar@gmail.com', 'Email address copied!')">📧 officialitsrexxtar@gmail.com</button>
+              <button class="contact-chip" onclick="copyText('OfficialitsRexxtaR@gmail.com', 'Email address copied!')">📧 OfficialitsRexxtaR@gmail.com</button>
               <a href="https://itsrexxtar.github.io/" target="_blank" rel="noopener noreferrer" class="contact-chip">🔗 itsRexxtaR Portfolio ↗</a>
             </div>
           </div>
@@ -1134,7 +1386,7 @@
             <span class="section-kicker">Executive Profile Snapshot</span>
             <h2 style="font-size: 1.35rem; font-weight: 800; margin-bottom: 0.4rem;">itsRexxtaR Systems &amp; Consulting</h2>
             <p style="font-size: 0.88rem; color: var(--text-muted);">
-              Bridging mission-critical desktop engineering, retail pharmacy operations, hardware diagnostics, and international digital commerce.
+              Bridging mission-critical desktop &amp; mobile engineering, retail pharmacy operations, AI/Blockchain training, and international digital commerce.
             </p>
 
             <div class="stats-grid">
@@ -1143,8 +1395,8 @@
                 <div class="stat-label">Multi-Disciplinary Experience</div>
               </div>
               <div class="stat-box">
-                <div class="stat-num">8+</div>
-                <div class="stat-label">Global Client Platforms</div>
+                <div class="stat-num">Global</div>
+                <div class="stat-label">US, EU, CA &amp; AU Client Portfolio</div>
               </div>
               <div class="stat-box">
                 <div class="stat-num">&lt;1 GB</div>
@@ -1165,87 +1417,111 @@
       </div>
     </section>
 
-    <!-- Core Competencies -->
+    <!-- Core Competencies (Expanded & Enriched) -->
     <section id="skills">
       <div class="container">
         <div class="section-header">
           <div>
-            <span class="section-kicker">Technical &amp; Operational Stack</span>
+            <span class="section-kicker">Comprehensive Technical &amp; Operational Stack</span>
             <h2 class="section-title">Core Competencies</h2>
           </div>
-          <p style="color: var(--text-muted); font-size: 0.88rem;">Click any category tab to filter or click a skill badge for applied context.</p>
+          <p style="color: var(--text-muted); font-size: 0.88rem;">Filter across 6 specialized domains or click any skill badge for applied engineering context.</p>
         </div>
 
         <div class="filter-bar" id="skill-filters">
-          <button class="filter-btn active" data-filter="all" onclick="filterSkills('all', this)">All Domains (5)</button>
+          <button class="filter-btn active" data-filter="all" onclick="filterSkills('all', this)">All Domains (6)</button>
           <button class="filter-btn" data-filter="desktop" onclick="filterSkills('desktop', this)">Desktop &amp; Systems</button>
+          <button class="filter-btn" data-filter="mobile" onclick="filterSkills('mobile', this)">Mobile App Dev</button>
           <button class="filter-btn" data-filter="web" onclick="filterSkills('web', this)">Web &amp; E-Commerce</button>
+          <button class="filter-btn" data-filter="ai" onclick="filterSkills('ai', this)">AI, Data &amp; Blockchain</button>
           <button class="filter-btn" data-filter="design" onclick="filterSkills('design', this)">UI/UX &amp; Design</button>
           <button class="filter-btn" data-filter="operations" onclick="filterSkills('operations', this)">Retail &amp; Agribusiness</button>
-          <button class="filter-btn" data-filter="hardware" onclick="filterSkills('hardware', this)">Hardware &amp; Practical</button>
         </div>
 
         <div class="skills-grid" id="skills-grid">
+          <!-- 1. Desktop & Systems Engineering -->
           <div class="glass-card skill-card" data-category="desktop">
-            <div class="skill-cat-title">⚙️ Desktop &amp; Systems Engineering</div>
+            <div class="skill-cat-title">⚙️ Desktop, Database &amp; Systems Engineering</div>
             <div class="skill-tags">
-              <span class="skill-pill" onclick="showSkillDetail('Python 3.13', 'Core language powering ItsRexxtaR POS and automated SQL Server migration engines.')">Python 3.13</span>
-              <span class="skill-pill" onclick="showSkillDetail('PyQt6', 'Hardware-accelerated native desktop GUI framework engineered for zero main-thread lag.')">PyQt6</span>
-              <span class="skill-pill" onclick="showSkillDetail('SQLAlchemy', 'Structured ORM & transactional data modeling for multi-terminal retail ledgers.')">SQLAlchemy</span>
-              <span class="skill-pill" onclick="showSkillDetail('SQLite 3.50 (WAL Mode)', 'Write-Ahead Logging mode tuned for instant barcode lookups and crash-safe concurrency.')">SQLite 3.50 (WAL Mode)</span>
-              <span class="skill-pill" onclick="showSkillDetail('Microsoft SQL Server (.mdf/.ldf Migration)', 'Automated extraction and normalization of legacy enterprise .mdf/.ldf databases.')">Microsoft SQL Server (.mdf/.ldf Migration)</span>
-              <span class="skill-pill" onclick="showSkillDetail('Multi-Terminal LAN Architecture', 'Synchronized server-client retail POS operations over local networks.')">Multi-Terminal LAN Architecture</span>
-              <span class="skill-pill" onclick="showSkillDetail('Role-Based Access Control (RBAC)', 'Granular permission tiers across Super Admin, Manager, and Cashier roles.')">Role-Based Access Control (RBAC)</span>
-              <span class="skill-pill" onclick="showSkillDetail('Cryptographic Integrity & Anti-Tamper Protection', 'Hash-chained audit logs and executable copy protection.')">Cryptographic Integrity &amp; Anti-Tamper Protection</span>
-              <span class="skill-pill" onclick="showSkillDetail('Thermal & A4 Print Engines', 'Live-preview receipt and invoice rendering engines.')">Thermal &amp; A4 Print Engines</span>
+              <span class="skill-pill" onclick="showSkillDetail('Python 3.13', 'High-performance application architecture powering ItsRexxtaR POS and automated ETL database migration scripts.')">Python 3.13</span>
+              <span class="skill-pill" onclick="showSkillDetail('PyQt6 & Desktop GUI', 'Native Windows desktop interfaces engineered with asynchronous QThread workers for 60 FPS responsiveness.')">PyQt6</span>
+              <span class="skill-pill" onclick="showSkillDetail('SQLAlchemy ORM', 'Transactional database modeling, connection pooling, and clean repository layers.')">SQLAlchemy</span>
+              <span class="skill-pill" onclick="showSkillDetail('SQLite 3.50 (WAL Mode)', 'Write-Ahead Logging tuned with memory-mapped I/O and composite indexing for instant barcode lookups.')">SQLite 3.50 (WAL Mode)</span>
+              <span class="skill-pill" onclick="showSkillDetail('Microsoft SQL Server (.mdf/.ldf Migration)', 'Automated extraction, schema mapping, and lossless migration of legacy SQL Server databases.')">Microsoft SQL Server (.mdf/.ldf Migration)</span>
+              <span class="skill-pill" onclick="showSkillDetail('Multi-Terminal LAN Architecture', 'Synchronized server-client retail POS operations over local area networks with conflict-safe commits.')">Multi-Terminal LAN Architecture</span>
+              <span class="skill-pill" onclick="showSkillDetail('Role-Based Access Control (RBAC)', 'Granular permission enforcement across Super Admin, Manager, and Cashier tiers.')">Role-Based Access Control (RBAC)</span>
+              <span class="skill-pill" onclick="showSkillDetail('Cryptographic Integrity & Anti-Tamper Protection', 'Hash-chained audit ledgers, integrity verification, and compiled binary protection.')">Cryptographic Integrity &amp; Anti-Tamper Protection</span>
+              <span class="skill-pill" onclick="showSkillDetail('Thermal (58mm/80mm) & A4 Print Engines', 'Live-preview ESC/POS thermal receipt and structured A4 invoice rendering engines.')">Thermal &amp; A4 Print Engines</span>
+              <span class="skill-pill" onclick="showSkillDetail('Low-RAM Memory Optimization (<1 GB)', 'Strict object lifecycle management, lazy widget loading, and minimal heap overhead for legacy PCs.')">Low-RAM Optimization (&lt;1 GB)</span>
+              <span class="skill-pill" onclick="showSkillDetail('PyInstaller & Atomic Packaging', 'Clean single-directory Windows executable packaging with automated SQLite backup & rollback.')">Windows Executable Packaging</span>
             </div>
           </div>
 
+          <!-- 2. Mobile Application Development -->
+          <div class="glass-card skill-card" data-category="mobile">
+            <div class="skill-cat-title">📱 Mobile Application Development (Android)</div>
+            <div class="skill-tags">
+              <span class="skill-pill" onclick="showSkillDetail('Native Android Architecture', 'End-to-end Android application design, lifecycle management, and background service orchestration.')">Android App Architecture</span>
+              <span class="skill-pill" onclick="showSkillDetail('Multi-Threaded Download Engines', 'Concurrent chunked HTTP/HTTPS media fetching with pause/resume state persistence.')">Multi-Threaded Download Engines</span>
+              <span class="skill-pill" onclick="showSkillDetail('Floating Overlay Widgets (WindowManager)', 'System-level floating circular action triggers for seamless cross-app media capture.')">Floating Overlay Triggers</span>
+              <span class="skill-pill" onclick="showSkillDetail('Offline-First Local Storage', 'Room / SQLite local profile management and zero-tracking media indexing.')">Offline-First Local Storage</span>
+              <span class="skill-pill" onclick="showSkillDetail('Ad-Free & Privacy-First UX', 'Clean, login-free user journeys engineered for speed and battery efficiency.')">Ad-Free &amp; Privacy-First UX</span>
+              <span class="skill-pill" onclick="showSkillDetail('APK Signing & Release Optimization', 'ProGuard/R8 shrinking, resource optimization, and clean package distribution (com.itsrexxtar.premium).')">APK Build &amp; Release Optimization</span>
+            </div>
+          </div>
+
+          <!-- 3. Web Development & E-Commerce -->
           <div class="glass-card skill-card" data-category="web">
-            <div class="skill-cat-title">🌐 Web Development &amp; E-Commerce</div>
+            <div class="skill-cat-title">🌐 Web Development, Cloud &amp; E-Commerce</div>
             <div class="skill-tags">
-              <span class="skill-pill" onclick="showSkillDetail('WordPress', 'Custom corporate and service websites delivered for international clients.')">WordPress</span>
-              <span class="skill-pill" onclick="showSkillDetail('Shopify', 'High-converting international e-commerce storefronts and catalog pipelines.')">Shopify</span>
-              <span class="skill-pill" onclick="showSkillDetail('WooCommerce', 'Full-scale online grocery and retail product architecture.')">WooCommerce</span>
-              <span class="skill-pill" onclick="showSkillDetail('Wix & Webflow', 'Responsive visual web builds for luxury renovation and service consultancies.')">Wix</span>
-              <span class="skill-pill" onclick="showSkillDetail('Webflow', 'Clean responsive web layouts and interactive brand showcases.')">Webflow</span>
-              <span class="skill-pill" onclick="showSkillDetail('GoDaddy Infrastructure & DNS Management', 'Domain provisioning, SSL, nameserver routing, and hosting administration.')">GoDaddy Infrastructure &amp; DNS Management</span>
-              <span class="skill-pill" onclick="showSkillDetail('JavaScript & HTML5/CSS3', 'Interactive frontend engineering and responsive cross-device layouts.')">JavaScript</span>
-              <span class="skill-pill" onclick="showSkillDetail('HTML5/CSS3', 'Semantic markup and modern responsive styling.')">HTML5/CSS3</span>
-              <span class="skill-pill" onclick="showSkillDetail('Responsive Web Design', 'Mobile-first fluid grids tested across phones, tablets, and desktops.')">Responsive Web Design</span>
-              <span class="skill-pill" onclick="showSkillDetail('Technical SEO', 'Search visibility optimization, metadata structure, and performance tuning.')">Technical SEO</span>
-              <span class="skill-pill" onclick="showSkillDetail('Social Media Management & Digital Marketing', 'Multi-channel brand growth and digital asset campaigns.')">Social Media Management &amp; Digital Marketing</span>
+              <span class="skill-pill" onclick="showSkillDetail('WordPress Custom Development', 'Custom themes, plugin integration, speed optimization, and corporate/advocacy web platforms.')">WordPress</span>
+              <span class="skill-pill" onclick="showSkillDetail('Shopify Storefront Engineering', 'International DTC e-commerce stores, product variant architecture, and conversion optimization.')">Shopify</span>
+              <span class="skill-pill" onclick="showSkillDetail('WooCommerce Architecture', 'High-SKU online grocery and retail catalogs with structured inventory filtering.')">WooCommerce</span>
+              <span class="skill-pill" onclick="showSkillDetail('Wix & Webflow', 'Bespoke responsive brand sites and interactive visual portfolios.')">Wix &amp; Webflow</span>
+              <span class="skill-pill" onclick="showSkillDetail('GoDaddy Infrastructure & DNS Management', 'Domain registration, A/CNAME/MX/TXT DNS records, SSL provisioning, and hosting migrations.')">GoDaddy Infrastructure &amp; DNS Management</span>
+              <span class="skill-pill" onclick="showSkillDetail('JavaScript (ES6+), HTML5 & CSS3', 'Modern interactive frontend components, Canvas animations, and semantic markup.')">JavaScript (ES6+), HTML5 &amp; CSS3</span>
+              <span class="skill-pill" onclick="showSkillDetail('Responsive Mobile-First Design', 'Fluid CSS Grid/Flexbox layouts tested across mobile, tablet, and desktop viewports.')">Responsive Web Design</span>
+              <span class="skill-pill" onclick="showSkillDetail('Technical SEO & Schema Markup', 'Core Web Vitals tuning, structured metadata, crawl optimization, and search ranking growth.')">Technical SEO &amp; Analytics</span>
+              <span class="skill-pill" onclick="showSkillDetail('Social Media Management & Digital Marketing', 'Multi-platform content strategy, visual campaigns, and audience growth for global brands.')">Social Media Management &amp; Digital Marketing</span>
+              <span class="skill-pill" onclick="showSkillDetail('Amazon FBA Product Research', 'Data-driven demand validation, revenue modeling, and supplier sourcing analysis.')">Amazon FBA Product Research</span>
             </div>
           </div>
 
+          <!-- 4. AI, Data Science & Blockchain Foundations -->
+          <div class="glass-card skill-card" data-category="ai">
+            <div class="skill-cat-title">🧠 AI, Data Analytics &amp; Blockchain Foundations</div>
+            <div class="skill-tags">
+              <span class="skill-pill" onclick="showSkillDetail('Artificial Intelligence (PIAIC AIC)', 'Trained in Python for AI, NumPy/Pandas numerical computing, and foundational machine learning workflows.')">Artificial Intelligence (PIAIC)</span>
+              <span class="skill-pill" onclick="showSkillDetail('Blockchain Architecture (PIAIC BCC)', 'Studied distributed ledger fundamentals, cryptographic hashing, consensus models, and smart contract concepts.')">Blockchain Fundamentals (PIAIC)</span>
+              <span class="skill-pill" onclick="showSkillDetail('AI-Assisted Engineering Workflows', 'Structured prompt engineering, automated code auditing, and rapid prototyping.')">AI-Assisted Engineering Workflows</span>
+              <span class="skill-pill" onclick="showSkillDetail('Data Cleansing & ETL Pipelines', 'Automated data normalization, validation, and cross-database transformation.')">Data Cleansing &amp; ETL Pipelines</span>
+              <span class="skill-pill" onclick="showSkillDetail('Cryptographic Hash Verification', 'Applying SHA-256 tamper-evident ledger checks in retail POS audit systems.')">Cryptographic Hash Verification</span>
+            </div>
+          </div>
+
+          <!-- 5. UI/UX & Graphic Design -->
           <div class="glass-card skill-card" data-category="design">
-            <div class="skill-cat-title">🎨 UI/UX &amp; Graphic Design</div>
+            <div class="skill-cat-title">🎨 UI/UX &amp; Brand Graphic Design</div>
             <div class="skill-tags">
-              <span class="skill-pill" onclick="showSkillDetail('Adobe Creative Suite', 'Complete visual production across Photoshop, Illustrator, InDesign, and After Effects.')">Adobe Creative Suite (Photoshop, Illustrator, InDesign, After Effects)</span>
-              <span class="skill-pill" onclick="showSkillDetail('Qt Style Sheets (QSS)', 'Custom desktop theming and crisp visual hierarchy for PyQt6 applications.')">Qt Style Sheets (QSS)</span>
-              <span class="skill-pill" onclick="showSkillDetail('Liquid Glass & Modern Interface Design', 'Translucent frosted-glass UI surfaces with smooth hardware animations.')">Liquid Glass &amp; Modern Interface Design</span>
-              <span class="skill-pill" onclick="showSkillDetail('Brand Identity & Logo Design', 'Distinctive logos, packaging graphics, and brand guidelines for global clients.')">Brand Identity &amp; Logo Design</span>
-              <span class="skill-pill" onclick="showSkillDetail('Typography & Color Theory', 'High-contrast legibility and cohesive visual palettes.')">Typography</span>
-              <span class="skill-pill" onclick="showSkillDetail('Color Theory', 'Strategic brand color systems for digital and print media.')">Color Theory</span>
+              <span class="skill-pill" onclick="showSkillDetail('Adobe Creative Suite', 'Professional visual production in Photoshop, Illustrator, InDesign, and After Effects.')">Adobe Creative Suite (Photoshop, Illustrator, InDesign, After Effects)</span>
+              <span class="skill-pill" onclick="showSkillDetail('Qt Style Sheets (QSS)', 'Custom dark/light themes, crisp control styling, and high-DPI desktop interfaces.')">Qt Style Sheets (QSS)</span>
+              <span class="skill-pill" onclick="showSkillDetail('Liquid Glass & Glassmorphism UI', 'Translucent frosted-glass surfaces, layered depth, and smooth micro-interactions.')">Liquid Glass &amp; Modern Interface Design</span>
+              <span class="skill-pill" onclick="showSkillDetail('Brand Identity & Logo Design', 'Complete visual identities, packaging layouts, and brand style guides for global clients.')">Brand Identity &amp; Logo Design</span>
+              <span class="skill-pill" onclick="showSkillDetail('Typography & Color Theory', 'Accessible contrast ratios, typographic hierarchy, and cohesive brand palettes.')">Typography &amp; Color Theory</span>
+              <span class="skill-pill" onclick="showSkillDetail('Wireframing & Conversion UX', 'User-centric checkout flows, intuitive POS cashier screens, and high-conversion landing pages.')">Wireframing &amp; Conversion UX</span>
             </div>
           </div>
 
+          <!-- 6. Retail, Agribusiness & Practical Operations -->
           <div class="glass-card skill-card" data-category="operations">
-            <div class="skill-cat-title">📊 Retail &amp; Agribusiness Operations</div>
+            <div class="skill-cat-title">📊 Retail, Agribusiness &amp; Operational Leadership</div>
             <div class="skill-tags">
-              <span class="skill-pill" onclick="showSkillDetail('Pharmacy Operations & POS Administration', 'End-to-end daily retail pharmacy workflow and POS administration at Health Care Pharmacy.')">Pharmacy Operations &amp; POS Administration</span>
-              <span class="skill-pill" onclick="showSkillDetail('Purchasing & Inventory Control (GRN)', 'Supplier procurement, Goods Received Notes (GRN), batch/expiry tracking, and margin control.')">Purchasing &amp; Inventory Control (GRN)</span>
-              <span class="skill-pill" onclick="showSkillDetail('Sales & Cash Counter Reconciliation', 'Daily register auditing, ledger verification, and financial accountability.')">Sales &amp; Cash Counter Reconciliation</span>
-              <span class="skill-pill" onclick="showSkillDetail('Agricultural Land & Farm Operations Management', 'Independent crop planning, irrigation scheduling, input sourcing, and harvest logistics.')">Agricultural Land &amp; Farm Operations Management</span>
-            </div>
-          </div>
-
-          <div class="glass-card skill-card" data-category="hardware">
-            <div class="skill-cat-title">🔧 Hardware, Technical &amp; Practical Skills</div>
-            <div class="skill-tags">
-              <span class="skill-pill" onclick="showSkillDetail('Mobile Device Diagnostics & Component Servicing', 'Smartphone hardware fault isolation, component-level repair, firmware flashing, and recovery.')">Mobile Device Diagnostics &amp; Component Servicing</span>
-              <span class="skill-pill" onclick="showSkillDetail('Basic Electrical Maintenance & Troubleshooting', 'Practical electrical diagnostics, wiring safety, and equipment maintenance.')">Basic Electrical Maintenance &amp; Troubleshooting</span>
-              <span class="skill-pill" onclick="showSkillDetail('Valid Driving Skills', 'Licensed and experienced in both Car and Agricultural Tractor operations.')">Valid Driving Skills (Car &amp; Agricultural Tractor Operations)</span>
+              <span class="skill-pill" onclick="showSkillDetail('Pharmacy Operations & POS Administration', 'End-to-end daily retail pharmacy workflow, compliance, and POS system administration.')">Pharmacy Operations &amp; POS Administration</span>
+              <span class="skill-pill" onclick="showSkillDetail('Purchasing & Inventory Control (GRN)', 'Vendor negotiation, Goods Received Notes (GRN), batch/expiry tracking, and profit-margin safeguards.')">Purchasing &amp; Inventory Control (GRN)</span>
+              <span class="skill-pill" onclick="showSkillDetail('Sales & Cash Counter Reconciliation', 'Daily register auditing, multi-shift cash reconciliation, and financial reporting.')">Sales &amp; Cash Counter Reconciliation</span>
+              <span class="skill-pill" onclick="showSkillDetail('Agricultural Land & Farm Operations Management', 'Independent crop planning, canal/tubewell irrigation scheduling, input sourcing, and harvest logistics.')">Agricultural Land &amp; Farm Operations Management</span>
+              <span class="skill-pill" onclick="showSkillDetail('Basic Electrical Maintenance & Troubleshooting', 'Practical electrical diagnostics, circuit safety, and equipment maintenance.')">Basic Electrical Maintenance &amp; Troubleshooting</span>
+              <span class="skill-pill" onclick="showSkillDetail('Valid Driving Skills', 'Experienced in both Car and Agricultural Tractor operations.')">Valid Driving (Car &amp; Agricultural Tractor)</span>
             </div>
           </div>
         </div>
@@ -1368,13 +1644,33 @@
             </div>
             <div class="exp-body">
               <ul class="project-list" style="margin-bottom:0.85rem;">
-                <li>Deliver full-cycle website development, e-commerce store administration, domain/DNS setup, brand identity/logo design, and social media management for international businesses across North America, Europe, and Australia (including freelance client delivery via Fiverr and direct global consulting).</li>
+                <li>Deliver full-cycle website development, e-commerce store administration, domain/DNS setup, brand identity/logo design, and social media management for multiple international businesses across North America, Europe, and Australia (including freelance client delivery via Fiverr and direct global consulting).</li>
               </ul>
-              <a href="#clients" class="btn btn-primary btn-sm">View All 8 Selected International Client Projects ↓</a>
+              <a href="#clients" data-liquid-scroll="#clients" class="btn btn-primary btn-sm">Explore Selected International Client Projects ↓</a>
             </div>
           </div>
 
-          <!-- Role 3 -->
+          <!-- Role 3: Mobile Application Developer -->
+          <div class="glass-card exp-card">
+            <div class="exp-header" onclick="toggleExp(this)">
+              <div>
+                <div class="exp-title">Mobile Application Developer (Android)</div>
+                <div class="exp-company">itsRexxtaR Mobile Systems — Chishtian, Pakistan</div>
+              </div>
+              <div style="display:flex; align-items:center; gap:0.6rem;">
+                <span class="exp-period">Ongoing</span>
+                <span class="icon-btn" style="padding:0.25rem 0.55rem;">▾</span>
+              </div>
+            </div>
+            <div class="exp-body">
+              <ul class="project-list" style="margin-bottom:0;">
+                <li>Architect, develop, and maintain native Android utility applications (including <strong>ItsRexxtaR Downloader</strong>, <code>com.itsrexxtar.premium</code>) engineered for multi-threaded media acceleration, zero-ad user experiences, and offline-first local profile storage.</li>
+                <li>Design responsive mobile interfaces, floating system overlay triggers, and low-overhead background download managers optimized across diverse Android OS versions.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Role 4: Agricultural Land Owner & Farm Manager -->
           <div class="glass-card exp-card">
             <div class="exp-header" onclick="toggleExp(this)">
               <div>
@@ -1392,42 +1688,23 @@
               </ul>
             </div>
           </div>
-
-          <!-- Role 4 -->
-          <div class="glass-card exp-card">
-            <div class="exp-header" onclick="toggleExp(this)">
-              <div>
-                <div class="exp-title">Mobile Hardware &amp; Servicing Specialist</div>
-                <div class="exp-company">Independent Technical Practice — Chishtian, Pakistan</div>
-              </div>
-              <div style="display:flex; align-items:center; gap:0.6rem;">
-                <span class="exp-period">Ongoing</span>
-                <span class="icon-btn" style="padding:0.25rem 0.55rem;">▾</span>
-              </div>
-            </div>
-            <div class="exp-body">
-              <ul class="project-list" style="margin-bottom:0;">
-                <li>Perform hardware diagnostics, component-level servicing, firmware flashing, and system recovery across smartphones and mobile devices, alongside basic electrical troubleshooting and maintenance.</li>
-              </ul>
-            </div>
-          </div>
         </div>
       </div>
     </section>
 
-    <!-- Selected International Client Projects (All 8 Clients) -->
+    <!-- Selected International Client Projects (No client count mentioned) -->
     <section id="clients">
       <div class="container">
         <div class="section-header">
           <div>
             <span class="section-kicker">Global Consulting Track Record</span>
-            <h2 class="section-title">Selected International Client Projects (8)</h2>
+            <h2 class="section-title">Selected International Client Projects</h2>
           </div>
-          <p style="color: var(--text-muted); font-size: 0.88rem;">Filter by industry or click any client card to open the full deliverable breakdown.</p>
+          <p style="color: var(--text-muted); font-size: 0.88rem;">Filter by industry or click any client card to inspect the full deliverable breakdown.</p>
         </div>
 
         <div class="filter-bar">
-          <button class="filter-btn active" onclick="filterClients('all', this)">All Clients (8)</button>
+          <button class="filter-btn active" onclick="filterClients('all', this)">All Sectors</button>
           <button class="filter-btn" onclick="filterClients('ecommerce', this)">E-Commerce &amp; Retail</button>
           <button class="filter-btn" onclick="filterClients('corporate', this)">Corporate &amp; Luxury</button>
           <button class="filter-btn" onclick="filterClients('community', this)">Coaching &amp; Advocacy</button>
@@ -1474,9 +1751,9 @@
           <!-- Client 4 -->
           <div class="glass-card client-card" data-client-cat="ecommerce">
             <div>
-              <span class="client-region">France • E-Commerce (5,000+ Clients)</span>
+              <span class="client-region">France • E-Commerce (5,000+ Customers)</span>
               <h4>BrusH (France)</h4>
-              <p>Managed e-commerce store operations, product presentation, and digital assets for a French oral-care brand retailing teeth-whitening solutions (PAP-strips, PAP+ powder, and V34 color correctors) serving 5,000+ clients.</p>
+              <p>Managed e-commerce store operations, product presentation, and digital assets for a French oral-care brand retailing teeth-whitening solutions (PAP-strips, PAP+ powder, and V34 color correctors) serving 5,000+ customers.</p>
             </div>
             <div class="client-footer">
               <button class="btn btn-secondary btn-sm" onclick="openClientModal(3)">📋 Case Details</button>
@@ -1513,7 +1790,7 @@
             <div>
               <span class="client-region">Industrial Automation &amp; Machinery</span>
               <h4>Autopack</h4>
-              <p>Developed web infrastructure and digital marketing materials for an industrial packaging machinery company specializing in importing, configuring, and installing automated packaging lines for commercial clients.</p>
+              <p>Developed web infrastructure and digital marketing materials for an industrial packaging machinery company specializing in importing, configuring, and installing automated packaging lines for commercial customers.</p>
             </div>
             <div class="client-footer">
               <button class="btn btn-secondary btn-sm" onclick="openClientModal(6)">📋 Case Details</button>
@@ -1535,17 +1812,18 @@
       </div>
     </section>
 
-    <!-- Education -->
+    <!-- Education & Specialized Technical Programs (Including PIAIC 2020) -->
     <section id="education">
       <div class="container">
         <div class="section-header">
           <div>
-            <span class="section-kicker">Academic Credentials</span>
+            <span class="section-kicker">Academic Degrees &amp; Specialized Programs</span>
             <h2 class="section-title">Education</h2>
           </div>
         </div>
 
         <div class="edu-cert-grid">
+          <!-- Degree 1 -->
           <div class="glass-card">
             <span class="project-badge">POSTGRADUATE DEGREE</span>
             <div class="edu-degree">Master of Arts (MA) in International Relations</div>
@@ -1556,6 +1834,19 @@
             </p>
           </div>
 
+          <!-- Specialized Program: PIAIC 2020 -->
+          <div class="glass-card">
+            <span class="project-badge">SPECIALIZED TECH INITIATIVE • PIAIC</span>
+            <div class="edu-degree">Presidential Initiative for Artificial Intelligence &amp; Computing (PIAIC)</div>
+            <div class="edu-uni">Lahore Campus, Pakistan</div>
+            <span class="edu-year">2020</span>
+            <ul class="project-list" style="margin-bottom: 0;">
+              <li><strong>Artificial Intelligence (AIC):</strong> Quarter Q1 | Batch 8 | Campus: Lahore</li>
+              <li><strong>Blockchain (BCC):</strong> Quarter Q1 | Batch 37 | Campus: Lahore</li>
+            </ul>
+          </div>
+
+          <!-- Degree 2 -->
           <div class="glass-card">
             <span class="project-badge">UNDERGRADUATE DEGREE</span>
             <div class="edu-degree">Bachelor of Science (BSc) in Computer Science</div>
@@ -1617,12 +1908,12 @@
         KAMAL ASHRAF — itsRexxtaR
       </p>
       <p style="margin-bottom: 1rem;">
-        Chishtian, Punjab, Pakistan • +92-346-177-1158 • officialitsrexxtar@gmail.com
+        Chishtian, Punjab, Pakistan • +92-346-177-1158 • OfficialitsRexxtaR@gmail.com
       </p>
       <div style="display:flex; justify-content:center; flex-wrap:wrap; gap:0.75rem;">
-        <a href="#top" class="icon-btn">↑ Top</a>
+        <a href="#top" data-liquid-scroll="#top" class="icon-btn">↑ Top</a>
         <a href="https://itsrexxtar.github.io/" target="_blank" rel="noopener noreferrer" class="icon-btn">🌐 Official Business Site</a>
-        <button class="icon-btn" onclick="openResumeModal()">🖨️ Print / Save CV</button>
+        <button class="icon-btn" onclick="openResumeModal()">🖨️ Full CV &amp; Print Preview</button>
       </div>
     </div>
   </footer>
@@ -1636,98 +1927,500 @@
   </div>
 
   <!-- Back to Top & Toast -->
-  <button id="back-to-top" aria-label="Back to Top" onclick="window.scrollTo({top:0, behavior:'smooth'})">↑</button>
+  <button id="back-to-top" aria-label="Back to Top" onclick="liquidScrollTo('#top')">↑</button>
   <div id="toast" role="status" aria-live="polite"></div>
 
   <script>
     /* =========================================================
-       1. ANIMATED CONSTELLATION & LIQUID WAVE CANVAS BACKGROUND
+       1. AUTOMATIC RANDOM / ROTATING THEME ON EVERY DEVICE / LOAD
+    ========================================================= */
+    const themes = ['', 'theme-cyan', 'theme-gold', 'theme-violet', 'theme-crimson', 'theme-teal'];
+    const themeNames = [
+      'itsRexxtaR Emerald Green',
+      'Cyber Cyan Blue',
+      'Executive Amber Gold',
+      'Quantum Violet',
+      'Crimson Pulse',
+      'Deep Oceanic Teal'
+    ];
+    let currentThemeIdx = 0;
+
+    (function applyAutoSessionTheme() {
+      try {
+        const lastIdx = parseInt(localStorage.getItem('itsrexxtar_last_theme_idx'), 10);
+        const timeEntropy = (Date.now() + Math.floor(Math.random() * 1000)) % themes.length;
+        let nextIdx = timeEntropy;
+        if (!isNaN(lastIdx) && nextIdx === lastIdx) {
+          nextIdx = (lastIdx + 1) % themes.length;
+        }
+        currentThemeIdx = nextIdx;
+        localStorage.setItem('itsrexxtar_last_theme_idx', String(currentThemeIdx));
+      } catch (e) {
+        currentThemeIdx = Math.floor(Math.random() * themes.length);
+      }
+      if (themes[currentThemeIdx]) {
+        document.body.classList.add(themes[currentThemeIdx]);
+      }
+    })();
+
+    function cycleTheme() {
+      document.body.classList.remove(...themes.filter(Boolean));
+      currentThemeIdx = (currentThemeIdx + 1) % themes.length;
+      if (themes[currentThemeIdx]) {
+        document.body.classList.add(themes[currentThemeIdx]);
+      }
+      try {
+        localStorage.setItem('itsrexxtar_last_theme_idx', String(currentThemeIdx));
+      } catch (e) {}
+      showToast(`Theme switched to ${themeNames[currentThemeIdx]}`);
+    }
+
+    /* =========================================================
+       2. CUSTOM UNIQUE LIQUID MORPHING CURSOR
+    ========================================================= */
+    const cursorOuter = document.getElementById('custom-cursor-outer');
+    const cursorInner = document.getElementById('custom-cursor-inner');
+    let cursorX = window.innerWidth / 2;
+    let cursorY = window.innerHeight / 2;
+    let outerX = cursorX;
+    let outerY = cursorY;
+
+    window.addEventListener('mousemove', (e) => {
+      cursorX = e.clientX;
+      cursorY = e.clientY;
+      cursorInner.style.left = cursorX + 'px';
+      cursorInner.style.top = cursorY + 'px';
+    });
+
+    function animateCursor() {
+      outerX += (cursorX - outerX) * 0.18;
+      outerY += (cursorY - outerY) * 0.18;
+      cursorOuter.style.left = outerX + 'px';
+      cursorOuter.style.top = outerY + 'px';
+      requestAnimationFrame(animateCursor);
+    }
+    animateCursor();
+
+    document.addEventListener('mouseover', (e) => {
+      if (e.target.closest('a, button, .skill-pill, .contact-chip, .exp-header, .fx-option')) {
+        cursorOuter.classList.add('cursor-hover');
+        cursorInner.classList.add('cursor-hover');
+      }
+    });
+
+    document.addEventListener('mouseout', (e) => {
+      if (e.target.closest('a, button, .skill-pill, .contact-chip, .exp-header, .fx-option')) {
+        cursorOuter.classList.remove('cursor-hover');
+        cursorInner.classList.remove('cursor-hover');
+      }
+    });
+
+    document.addEventListener('mousedown', () => cursorOuter.classList.add('cursor-click'));
+    document.addEventListener('mouseup', () => cursorOuter.classList.remove('cursor-click'));
+
+    /* =========================================================
+       3. LIQUID WATER-FLOW SCROLL NAVIGATION ANIMATION
+    ========================================================= */
+    function liquidScrollTo(targetSelector, clickEvent = null) {
+      const targetEl = document.querySelector(targetSelector);
+      if (!targetEl) return;
+
+      const waveEl = document.getElementById('liquid-scroll-wave');
+      if (clickEvent && clickEvent.clientX) {
+        waveEl.style.setProperty('--wave-x', clickEvent.clientX + 'px');
+        waveEl.style.setProperty('--wave-y', clickEvent.clientY + 'px');
+      } else {
+        waveEl.style.setProperty('--wave-x', '50%');
+        waveEl.style.setProperty('--wave-y', '0%');
+      }
+      waveEl.classList.remove('flowing');
+      void waveEl.offsetWidth;
+      waveEl.classList.add('flowing');
+
+      const headerOffset = 74;
+      const startY = window.scrollY;
+      const targetRect = targetEl.getBoundingClientRect();
+      const targetY = Math.max(0, startY + targetRect.top - headerOffset);
+      const distance = targetY - startY;
+      const duration = Math.min(1350, Math.max(650, Math.abs(distance) * 0.55));
+      let startTime = null;
+
+      // Fluid easeInOutQuint wave physics
+      function fluidEase(t) {
+        return t < 0.5
+          ? 16 * t * t * t * t * t
+          : 1 - Math.pow(-2 * t + 2, 5) / 2;
+      }
+
+      function stepScroll(timestamp) {
+        if (!startTime) startTime = timestamp;
+        const elapsed = timestamp - startTime;
+        const progress = Math.min(elapsed / duration, 1);
+        const eased = fluidEase(progress);
+        window.scrollTo(0, startY + distance * eased);
+        if (progress < 1) {
+          requestAnimationFrame(stepScroll);
+        }
+      }
+      requestAnimationFrame(stepScroll);
+    }
+
+    document.querySelectorAll('[data-liquid-scroll]').forEach(link => {
+      link.addEventListener('click', (e) => {
+        e.preventDefault();
+        const selector = link.getAttribute('data-liquid-scroll');
+        liquidScrollTo(selector, e);
+      });
+    });
+
+    /* =========================================================
+       4. 11 DISTINCT BACKGROUND PARTICLE & SHADER ENGINES
     ========================================================= */
     const canvas = document.getElementById('bg-canvas');
     const ctx = canvas.getContext('2d');
-    let particles = [];
-    let animationActive = true;
+    let currentFxMode = 'constellation';
     let animFrameId = null;
-    let mouse = { x: null, y: null, radius: 145 };
+    let tick = 0;
+    let mouse = { x: null, y: null, radius: 150 };
+
+    // State containers for each distinct mode
+    let particles = [];
+    let matrixDrops = [];
+    let stars = [];
+    let orbs = [];
+    let fireflies = [];
+    let circuits = [];
+    let polygons = [];
 
     function getAccentRGB() {
       if (document.body.classList.contains('theme-cyan')) return '56, 189, 248';
       if (document.body.classList.contains('theme-gold')) return '245, 158, 11';
+      if (document.body.classList.contains('theme-violet')) return '168, 85, 247';
+      if (document.body.classList.contains('theme-crimson')) return '244, 63, 94';
+      if (document.body.classList.contains('theme-teal')) return '20, 184, 166';
       return '16, 185, 129';
+    }
+
+    function getSecondaryRGB() {
+      if (document.body.classList.contains('theme-cyan')) return '168, 85, 247';
+      if (document.body.classList.contains('theme-gold')) return '16, 185, 129';
+      if (document.body.classList.contains('theme-violet')) return '56, 189, 248';
+      if (document.body.classList.contains('theme-crimson')) return '251, 191, 36';
+      if (document.body.classList.contains('theme-teal')) return '129, 140, 248';
+      return '56, 189, 248';
     }
 
     function resizeCanvas() {
       canvas.width = window.innerWidth;
       canvas.height = window.innerHeight;
-      initParticles();
+      initAllFxData();
     }
 
-    class Particle {
-      constructor() {
-        this.x = Math.random() * canvas.width;
-        this.y = Math.random() * canvas.height;
-        this.vx = (Math.random() - 0.5) * 0.65;
-        this.vy = (Math.random() - 0.5) * 0.65;
-        this.size = Math.random() * 2.2 + 1;
-      }
-      update() {
-        this.x += this.vx;
-        this.y += this.vy;
-        if (this.x < 0 || this.x > canvas.width) this.vx *= -1;
-        if (this.y < 0 || this.y > canvas.height) this.vy *= -1;
+    function initAllFxData() {
+      const area = canvas.width * canvas.height;
+      // 1. Constellation
+      particles = Array.from({ length: Math.min(85, Math.floor(area / 16000)) }, () => ({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        vx: (Math.random() - 0.5) * 0.7,
+        vy: (Math.random() - 0.5) * 0.7,
+        size: Math.random() * 2.2 + 1
+      }));
 
-        if (mouse.x !== null && mouse.y !== null) {
-          const dx = mouse.x - this.x;
-          const dy = mouse.y - this.y;
-          const dist = Math.hypot(dx, dy);
-          if (dist < mouse.radius && dist > 0) {
-            const force = (mouse.radius - dist) / mouse.radius;
-            this.x -= (dx / dist) * force * 1.4;
-            this.y -= (dy / dist) * force * 1.4;
-          }
-        }
-      }
-      draw(rgb) {
-        ctx.beginPath();
-        ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
-        ctx.fillStyle = `rgba(${rgb}, 0.72)`;
-        ctx.fill();
-      }
+      // 2. Matrix Rain
+      const cols = Math.floor(canvas.width / 20);
+      matrixDrops = Array.from({ length: cols }, () => Math.random() * -50);
+
+      // 3. Warp Starfield
+      stars = Array.from({ length: 160 }, () => ({
+        x: (Math.random() - 0.5) * canvas.width,
+        y: (Math.random() - 0.5) * canvas.height,
+        z: Math.random() * canvas.width
+      }));
+
+      // 4. Liquid Glass Orbs
+      orbs = Array.from({ length: 24 }, () => ({
+        x: Math.random() * canvas.width,
+        y: canvas.height + Math.random() * 200,
+        r: Math.random() * 28 + 10,
+        speed: Math.random() * 0.9 + 0.35,
+        wobble: Math.random() * Math.PI * 2
+      }));
+
+      // 8. Fireflies
+      fireflies = Array.from({ length: 55 }, () => ({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        ang: Math.random() * Math.PI * 2,
+        speed: Math.random() * 0.8 + 0.3,
+        phase: Math.random() * Math.PI * 2,
+        r: Math.random() * 2.6 + 1.4
+      }));
+
+      // 9. Microchip Circuit Traces
+      circuits = Array.from({ length: 26 }, () => ({
+        x: Math.floor(Math.random() * (canvas.width / 40)) * 40,
+        y: Math.floor(Math.random() * (canvas.height / 40)) * 40,
+        dir: Math.floor(Math.random() * 4),
+        len: 0,
+        maxLen: Math.floor(Math.random() * 4 + 2) * 40,
+        trail: []
+      }));
+
+      // 11. Geo Polygons
+      polygons = Array.from({ length: 20 }, () => ({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        vx: (Math.random() - 0.5) * 0.5,
+        vy: (Math.random() - 0.5) * 0.5,
+        sides: Math.floor(Math.random() * 4) + 3,
+        size: Math.random() * 22 + 12,
+        rot: Math.random() * Math.PI * 2,
+        vrot: (Math.random() - 0.5) * 0.015
+      }));
     }
 
-    function initParticles() {
-      particles = [];
-      const count = Math.min(85, Math.floor((canvas.width * canvas.height) / 16000));
-      for (let i = 0; i < count; i++) {
-        particles.push(new Particle());
-      }
-    }
-
-    function animateCanvas() {
-      if (!animationActive) return;
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
+    function renderFxFrame() {
+      if (currentFxMode === 'off') return;
+      tick += 0.02;
       const rgb = getAccentRGB();
+      const rgb2 = getSecondaryRGB();
 
-      for (let i = 0; i < particles.length; i++) {
-        particles[i].update();
-        particles[i].draw(rgb);
+      if (currentFxMode === 'matrix') {
+        ctx.fillStyle = 'rgba(5, 10, 8, 0.14)';
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+        ctx.fillStyle = `rgba(${rgb}, 0.78)`;
+        ctx.font = '14px "JetBrains Mono", monospace';
+        const chars = '01REXXTARPOSPYQT6SQLITEAI';
+        for (let i = 0; i < matrixDrops.length; i++) {
+          const ch = chars[Math.floor(Math.random() * chars.length)];
+          ctx.fillText(ch, i * 20, matrixDrops[i] * 20);
+          if (matrixDrops[i] * 20 > canvas.height && Math.random() > 0.975) {
+            matrixDrops[i] = 0;
+          }
+          matrixDrops[i] += 0.65;
+        }
+      } else {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
 
-        for (let j = i + 1; j < particles.length; j++) {
-          const dx = particles[i].x - particles[j].x;
-          const dy = particles[i].y - particles[j].y;
-          const dist = Math.hypot(dx, dy);
-          if (dist < 135) {
-            const opacity = (1 - dist / 135) * 0.28;
+        if (currentFxMode === 'constellation') {
+          for (let i = 0; i < particles.length; i++) {
+            const p = particles[i];
+            p.x += p.vx;
+            p.y += p.vy;
+            if (p.x < 0 || p.x > canvas.width) p.vx *= -1;
+            if (p.y < 0 || p.y > canvas.height) p.vy *= -1;
+            if (mouse.x !== null) {
+              const dx = mouse.x - p.x, dy = mouse.y - p.y;
+              const d = Math.hypot(dx, dy);
+              if (d < mouse.radius && d > 0) {
+                p.x -= (dx / d) * 1.2;
+                p.y -= (dy / d) * 1.2;
+              }
+            }
             ctx.beginPath();
-            ctx.strokeStyle = `rgba(${rgb}, ${opacity})`;
+            ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+            ctx.fillStyle = `rgba(${rgb}, 0.75)`;
+            ctx.fill();
+            for (let j = i + 1; j < particles.length; j++) {
+              const p2 = particles[j];
+              const d = Math.hypot(p.x - p2.x, p.y - p2.y);
+              if (d < 135) {
+                ctx.beginPath();
+                ctx.strokeStyle = `rgba(${rgb}, ${(1 - d / 135) * 0.28})`;
+                ctx.lineWidth = 1;
+                ctx.moveTo(p.x, p.y);
+                ctx.lineTo(p2.x, p2.y);
+                ctx.stroke();
+              }
+            }
+          }
+        } else if (currentFxMode === 'starfield') {
+          const cx = canvas.width / 2, cy = canvas.height / 2;
+          for (const s of stars) {
+            s.z -= 4.2;
+            if (s.z <= 1) {
+              s.x = (Math.random() - 0.5) * canvas.width;
+              s.y = (Math.random() - 0.5) * canvas.height;
+              s.z = canvas.width;
+            }
+            const sx = (s.x / s.z) * canvas.width + cx;
+            const sy = (s.y / s.z) * canvas.height + cy;
+            const r = Math.max(0.5, (1 - s.z / canvas.width) * 3.2);
+            ctx.beginPath();
+            ctx.arc(sx, sy, r, 0, Math.PI * 2);
+            ctx.fillStyle = `rgba(${rgb}, ${1 - s.z / canvas.width})`;
+            ctx.fill();
+          }
+        } else if (currentFxMode === 'bubbles') {
+          for (const o of orbs) {
+            o.y -= o.speed;
+            o.wobble += 0.02;
+            const drawX = o.x + Math.sin(o.wobble) * 18;
+            if (o.y < -60) {
+              o.y = canvas.height + 60;
+              o.x = Math.random() * canvas.width;
+            }
+            const grad = ctx.createRadialGradient(drawX - o.r * 0.3, o.y - o.r * 0.3, 2, drawX, o.y, o.r);
+            grad.addColorStop(0, `rgba(255, 255, 255, 0.25)`);
+            grad.addColorStop(0.5, `rgba(${rgb}, 0.14)`);
+            grad.addColorStop(1, `rgba(${rgb2}, 0.02)`);
+            ctx.beginPath();
+            ctx.arc(drawX, o.y, o.r, 0, Math.PI * 2);
+            ctx.fillStyle = grad;
+            ctx.fill();
+            ctx.strokeStyle = `rgba(${rgb}, 0.32)`;
             ctx.lineWidth = 1;
-            ctx.moveTo(particles[i].x, particles[i].y);
-            ctx.lineTo(particles[j].x, particles[j].y);
+            ctx.stroke();
+          }
+        } else if (currentFxMode === 'waves') {
+          for (let w = 0; w < 5; w++) {
+            ctx.beginPath();
+            ctx.strokeStyle = `rgba(${w % 2 === 0 ? rgb : rgb2}, ${0.28 - w * 0.04})`;
+            ctx.lineWidth = 2;
+            for (let x = 0; x <= canvas.width; x += 14) {
+              const y = canvas.height * (0.35 + w * 0.09) +
+                Math.sin(x * 0.004 + tick * 1.4 + w) * 42 +
+                Math.cos(x * 0.009 - tick + w) * 18;
+              if (x === 0) ctx.moveTo(x, y);
+              else ctx.lineTo(x, y);
+            }
+            ctx.stroke();
+          }
+        } else if (currentFxMode === 'dna') {
+          const cx = canvas.width * 0.82;
+          const spacing = 26;
+          for (let y = 20; y < canvas.height - 20; y += spacing) {
+            const phase = y * 0.022 + tick * 2;
+            const x1 = cx + Math.sin(phase) * 95;
+            const x2 = cx + Math.sin(phase + Math.PI) * 95;
+            ctx.beginPath();
+            ctx.strokeStyle = `rgba(${rgb}, 0.22)`;
+            ctx.moveTo(x1, y);
+            ctx.lineTo(x2, y);
+            ctx.stroke();
+
+            ctx.beginPath();
+            ctx.arc(x1, y, 4, 0, Math.PI * 2);
+            ctx.fillStyle = `rgba(${rgb}, 0.85)`;
+            ctx.fill();
+
+            ctx.beginPath();
+            ctx.arc(x2, y, 4, 0, Math.PI * 2);
+            ctx.fillStyle = `rgba(${rgb2}, 0.85)`;
+            ctx.fill();
+          }
+        } else if (currentFxMode === 'hexgrid') {
+          const size = 38;
+          const dx = size * 1.732;
+          const dy = size * 1.5;
+          for (let row = 0; row < canvas.height / dy + 2; row++) {
+            for (let col = 0; col < canvas.width / dx + 2; col++) {
+              const cx = col * dx + (row % 2 === 1 ? dx / 2 : 0);
+              const cy = row * dy;
+              const pulse = (Math.sin(cx * 0.01 + cy * 0.01 + tick * 2) + 1) * 0.5;
+              ctx.beginPath();
+              for (let s = 0; s < 6; s++) {
+                const ang = (Math.PI / 3) * s + Math.PI / 6;
+                const px = cx + size * 0.88 * Math.cos(ang);
+                const py = cy + size * 0.88 * Math.sin(ang);
+                if (s === 0) ctx.moveTo(px, py);
+                else ctx.lineTo(px, py);
+              }
+              ctx.closePath();
+              ctx.strokeStyle = `rgba(${rgb}, ${0.06 + pulse * 0.16})`;
+              ctx.lineWidth = 1;
+              ctx.stroke();
+            }
+          }
+        } else if (currentFxMode === 'fireflies') {
+          for (const f of fireflies) {
+            f.ang += (Math.random() - 0.5) * 0.18;
+            f.x += Math.cos(f.ang) * f.speed;
+            f.y += Math.sin(f.ang) * f.speed;
+            f.phase += 0.05;
+            if (f.x < 0) f.x = canvas.width;
+            if (f.x > canvas.width) f.x = 0;
+            if (f.y < 0) f.y = canvas.height;
+            if (f.y > canvas.height) f.y = 0;
+            const alpha = (Math.sin(f.phase) + 1) * 0.45 + 0.1;
+            ctx.beginPath();
+            ctx.arc(f.x, f.y, f.r * 2.5, 0, Math.PI * 2);
+            ctx.fillStyle = `rgba(${rgb}, ${alpha * 0.25})`;
+            ctx.fill();
+            ctx.beginPath();
+            ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+            ctx.fillStyle = `rgba(${rgb2}, ${alpha})`;
+            ctx.fill();
+          }
+        } else if (currentFxMode === 'circuit') {
+          const dirs = [[2, 0], [0, 2], [-2, 0], [0, -2]];
+          for (const c of circuits) {
+            c.trail.push({ x: c.x, y: c.y });
+            if (c.trail.length > 35) c.trail.shift();
+            c.x += dirs[c.dir][0];
+            c.y += dirs[c.dir][1];
+            c.len += 2;
+            if (c.len >= c.maxLen) {
+              c.len = 0;
+              c.dir = (c.dir + (Math.random() > 0.5 ? 1 : 3)) % 4;
+              c.maxLen = Math.floor(Math.random() * 4 + 2) * 40;
+            }
+            if (c.x < 0 || c.x > canvas.width || c.y < 0 || c.y > canvas.height) {
+              c.x = Math.floor(Math.random() * (canvas.width / 40)) * 40;
+              c.y = Math.floor(Math.random() * (canvas.height / 40)) * 40;
+              c.trail = [];
+            }
+            if (c.trail.length > 1) {
+              ctx.beginPath();
+              ctx.strokeStyle = `rgba(${rgb}, 0.35)`;
+              ctx.lineWidth = 1.6;
+              ctx.moveTo(c.trail[0].x, c.trail[0].y);
+              for (const pt of c.trail) ctx.lineTo(pt.x, pt.y);
+              ctx.stroke();
+              ctx.beginPath();
+              ctx.arc(c.x, c.y, 3, 0, Math.PI * 2);
+              ctx.fillStyle = `rgba(${rgb2}, 0.85)`;
+              ctx.fill();
+            }
+          }
+        } else if (currentFxMode === 'vortex') {
+          const cx = canvas.width / 2, cy = canvas.height / 2;
+          for (let i = 0; i < 140; i++) {
+            const angle = i * 0.25 + tick * 0.8;
+            const radius = i * 3.6;
+            const x = cx + Math.cos(angle) * radius;
+            const y = cy + Math.sin(angle) * radius * 0.62;
+            ctx.beginPath();
+            ctx.arc(x, y, 2.1, 0, Math.PI * 2);
+            ctx.fillStyle = `rgba(${i % 2 === 0 ? rgb : rgb2}, ${Math.max(0.08, 0.75 - i / 180)})`;
+            ctx.fill();
+          }
+        } else if (currentFxMode === 'geometric') {
+          for (const g of polygons) {
+            g.x += g.vx;
+            g.y += g.vy;
+            g.rot += g.vrot;
+            if (g.x < -40) g.x = canvas.width + 40;
+            if (g.x > canvas.width + 40) g.x = -40;
+            if (g.y < -40) g.y = canvas.height + 40;
+            if (g.y > canvas.height + 40) g.y = -40;
+            ctx.beginPath();
+            for (let s = 0; s < g.sides; s++) {
+              const a = g.rot + (s * Math.PI * 2) / g.sides;
+              const px = g.x + Math.cos(a) * g.size;
+              const py = g.y + Math.sin(a) * g.size;
+              if (s === 0) ctx.moveTo(px, py);
+              else ctx.lineTo(px, py);
+            }
+            ctx.closePath();
+            ctx.strokeStyle = `rgba(${rgb}, 0.34)`;
+            ctx.lineWidth = 1.4;
             ctx.stroke();
           }
         }
       }
-      animFrameId = requestAnimationFrame(animateCanvas);
+      animFrameId = requestAnimationFrame(renderFxFrame);
     }
 
     window.addEventListener('resize', resizeCanvas);
@@ -1741,44 +2434,46 @@
     });
 
     resizeCanvas();
-    animateCanvas();
+    renderFxFrame();
 
-    function toggleAnimation() {
-      animationActive = !animationActive;
-      const label = document.getElementById('anim-label');
-      if (animationActive) {
-        label.textContent = 'FX: ON';
-        animateCanvas();
-        showToast('Background particle animation enabled');
-      } else {
-        label.textContent = 'FX: OFF';
-        if (animFrameId) cancelAnimationFrame(animFrameId);
-        ctx.clearRect(0, 0, canvas.width, canvas.height);
-        showToast('Background animation paused');
-      }
+    function toggleFxDropdown(e) {
+      e.stopPropagation();
+      document.getElementById('fx-dropdown-menu').classList.toggle('open');
     }
 
-    const themes = ['', 'theme-cyan', 'theme-gold'];
-    const themeNames = ['itsRexxtaR Emerald Green', 'Cyber Cyan Blue', 'Executive Gold'];
-    let currentThemeIdx = 0;
-
-    function cycleTheme() {
-      document.body.classList.remove(...themes.filter(Boolean));
-      currentThemeIdx = (currentThemeIdx + 1) % themes.length;
-      if (themes[currentThemeIdx]) {
-        document.body.classList.add(themes[currentThemeIdx]);
+    document.addEventListener('click', (e) => {
+      const menu = document.getElementById('fx-dropdown-menu');
+      if (menu && !e.target.closest('.fx-dropdown-wrapper')) {
+        menu.classList.remove('open');
       }
-      showToast(`Theme switched to ${themeNames[currentThemeIdx]}`);
+    });
+
+    function setFxMode(mode, label) {
+      currentFxMode = mode;
+      document.getElementById('fx-current-label').textContent = 'FX: ' + label;
+      document.querySelectorAll('.fx-option').forEach(opt => {
+        opt.classList.toggle('active', opt.dataset.fx === mode);
+      });
+      document.getElementById('fx-dropdown-menu').classList.remove('open');
+      if (animFrameId) cancelAnimationFrame(animFrameId);
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      if (mode !== 'off') {
+        initAllFxData();
+        renderFxFrame();
+        showToast(`Background FX set to: ${label}`);
+      } else {
+        showToast('Background FX disabled');
+      }
     }
 
     /* =========================================================
-       2. TYPING ROLE EFFECT & SCROLL HANDLERS
+       5. TYPING ROLE EFFECT & SCROLL PROGRESS
     ========================================================= */
     const roles = [
       'Software & Web Developer',
       'Retail Pharmacy Operations & POS Manager',
       'International E-Commerce Consultant',
-      'Agribusiness Manager & Mobile Hardware Specialist'
+      'Android Application Developer & Agribusiness Manager'
     ];
     let roleIndex = 0;
     let charIndex = 0;
@@ -1819,7 +2514,7 @@
     });
 
     /* =========================================================
-       3. MOBILE DRAWER, FILTERS & ACCORDION CONTROLS
+       6. MOBILE DRAWER, FILTERS & ACCORDION CONTROLS
     ========================================================= */
     function toggleMobileMenu() {
       document.getElementById('mobile-drawer').classList.toggle('open');
@@ -1865,7 +2560,7 @@
     }
 
     /* =========================================================
-       4. MODALS: PROJECTS, CLIENT CASE STUDIES, CONTACT & CV
+       7. MODALS: PROJECTS, CLIENTS, CONTACT & 100% ATS / EUROPASS CV
     ========================================================= */
     const modal = document.getElementById('universal-modal');
     const modalContent = document.getElementById('modal-content');
@@ -2004,8 +2699,8 @@
       },
       {
         title: 'BrusH (France)',
-        region: 'European Oral-Care E-Commerce (5,000+ Clients)',
-        summary: 'Managed e-commerce store operations, product presentation, and digital assets for a French oral-care brand retailing teeth-whitening solutions (PAP-strips, PAP+ powder, and V34 color correctors) serving a customer base of 5,000+ clients.',
+        region: 'European Oral-Care E-Commerce (5,000+ Customers)',
+        summary: 'Managed e-commerce store operations, product presentation, and digital assets for a French oral-care brand retailing teeth-whitening solutions (PAP-strips, PAP+ powder, and V34 color correctors) serving 5,000+ customers.',
         deliverables: ['E-Commerce Storefront Administration', 'Product Presentation for PAP-strips, PAP+ Powder & V34', 'High-Conversion Digital Marketing Assets']
       },
       {
@@ -2024,7 +2719,7 @@
       {
         title: 'Autopack',
         region: 'Industrial Packaging Machinery',
-        summary: 'Developed web infrastructure and digital marketing materials for an industrial packaging machinery company specializing in importing, configuring, and installing automated packaging lines for commercial clients.',
+        summary: 'Developed web infrastructure and digital marketing materials for an industrial packaging machinery company specializing in importing, configuring, and installing automated packaging lines for commercial customers.',
         deliverables: ['B2B Web Infrastructure & Technical Specs', 'Industrial Equipment Marketing Collateral', 'Commercial Lead Presentation']
       },
       {
@@ -2074,7 +2769,7 @@
         <div style="display:flex; gap:0.65rem; flex-wrap:wrap;">
           <button class="btn btn-primary btn-sm" onclick="sendViaEmail()">📧 Launch Email Client</button>
           <button class="btn btn-secondary btn-sm" onclick="sendViaWhatsApp()">💬 Send via WhatsApp</button>
-          <button class="btn btn-secondary btn-sm" onclick="copyText('officialitsrexxtar@gmail.com', 'Email copied!')">📋 Copy Email</button>
+          <button class="btn btn-secondary btn-sm" onclick="copyText('OfficialitsRexxtaR@gmail.com', 'Email copied!')">📋 Copy Email</button>
         </div>
       `);
     }
@@ -2088,7 +2783,7 @@
 From: ${name}
 
 ${msg}`);
-      window.location.href = `mailto:officialitsrexxtar@gmail.com?subject=${subj}&body=${body}`;
+      window.location.href = `mailto:OfficialitsRexxtaR@gmail.com?subject=${subj}&body=${body}`;
       showToast('Opening email composer...');
     }
 
@@ -2104,33 +2799,370 @@ ${msg}`);
       showToast('Opening WhatsApp chat...');
     }
 
+    /* =========================================================
+       8. FULL CV & PRINT PREVIEW WITH ATS vs EUROPEAN UNION CHOICE
+    ========================================================= */
     function openResumeModal() {
       openModal(`
         <span class="section-kicker">Complete 2026 Curriculum Vitae</span>
         <h3 id="modal-title" style="font-size:1.45rem; margin-bottom:0.4rem;">Kamal Ashraf — Comprehensive Resume (2026)</h3>
-        <p style="color:var(--text-secondary); font-size:0.88rem; margin-bottom:1rem;">
-          You can print this portfolio directly as a clean PDF/paper resume or copy the formatted plain-text CV to your clipboard.
+        <p style="color:var(--text-secondary); font-size:0.88rem;">
+          Click <strong>Print &amp; Save PDF</strong> to choose between a <strong>100% ATS-Approved Executive CV</strong> or an official <strong>European Union (Europass-Style) CV</strong>, or copy the complete plain-text resume.
         </p>
-        <div style="display:flex; gap:0.75rem; flex-wrap:wrap;">
-          <button class="btn btn-primary btn-sm" onclick="closeModal(); setTimeout(() => window.print(), 250);">🖨️ Print / Save as PDF</button>
-          <button class="btn btn-secondary btn-sm" onclick="copyFullCV()">📋 Copy Complete Resume Text</button>
-          <button class="btn btn-secondary btn-sm" onclick="closeModal()">Close</button>
+
+        <div id="cv-format-selector" style="margin-top:1.1rem;">
+          <div style="display:flex; gap:0.75rem; flex-wrap:wrap;">
+            <button class="btn btn-primary btn-sm" onclick="showCvFormatOptions()">🖨️ Print &amp; Save PDF (Choose Format)</button>
+            <button class="btn btn-secondary btn-sm" onclick="copyFullCV()">📋 Copy Complete Resume Text</button>
+            <button class="btn btn-secondary btn-sm" onclick="closeModal()">Close</button>
+          </div>
+        </div>
+
+        <div id="cv-choice-panel" style="display:none; margin-top:1.25rem; padding-top:1.1rem; border-top:1px solid rgba(255,255,255,0.1);">
+          <h4 style="font-size:1rem; color:var(--accent); margin-bottom:0.35rem;">Which CV Format Would You Like to Download / Print?</h4>
+          <p style="font-size:0.84rem; color:var(--text-muted);">Select your target standard below. A clean, dedicated print-ready document will open immediately for Save as PDF or direct printing:</p>
+          <div class="cv-choice-grid">
+            <div class="cv-choice-card">
+              <div>
+                <span class="project-badge" style="margin-bottom:0.5rem;">NORTH AMERICA / GLOBAL TECH</span>
+                <h5 style="font-size:1.05rem; margin-bottom:0.35rem;">100% ATS-Approved Standard CV</h5>
+                <p style="font-size:0.82rem; color:var(--text-secondary);">
+                  Single-column semantic layout, zero graphics/tables that block Applicant Tracking Systems, clean serif/sans typography, quantified bullet points, and keyword-optimized headings.
+                </p>
+              </div>
+              <button class="btn btn-primary btn-sm" onclick="generateAndPrintCV('ats')">⬇️ Download / Print ATS CV (PDF)</button>
+            </div>
+
+            <div class="cv-choice-card">
+              <div>
+                <span class="project-badge" style="margin-bottom:0.5rem;">EUROPE / EUROPASS STANDARD</span>
+                <h5 style="font-size:1.05rem; margin-bottom:0.35rem;">European Union (Europass-Style) CV</h5>
+                <p style="font-size:0.82rem; color:var(--text-secondary);">
+                  Official European Union structured grid with signature EU blue accent bar, CEFR language proficiency matrix (IELTS 6.5 / B2-C1), chronological work &amp; PIAIC/University credentials.
+                </p>
+              </div>
+              <button class="btn btn-primary btn-sm" onclick="generateAndPrintCV('eu')">⬇️ Download / Print EU Standard CV (PDF)</button>
+            </div>
+          </div>
         </div>
       `);
+    }
+
+    function showCvFormatOptions() {
+      const panel = document.getElementById('cv-choice-panel');
+      if (panel) panel.style.display = 'block';
+    }
+
+    function generateAndPrintCV(format) {
+      const printWin = window.open('', '_blank', 'width=940,height=1050');
+      if (!printWin) {
+        showToast('Please allow pop-ups in your browser to generate the PDF CV.');
+        return;
+      }
+
+      const atsHtml = `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Kamal_Ashraf_ATS_Approved_Resume_2026</title>
+<style>
+  @page { size: A4; margin: 14mm 16mm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Calibri', 'Arial', 'Helvetica Neue', sans-serif; color: #111827; background: #fff; font-size: 10.2pt; line-height: 1.42; }
+  .header { text-align: center; border-bottom: 2px solid #111827; padding-bottom: 8px; margin-bottom: 10px; }
+  .header h1 { font-size: 20pt; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; color: #000; }
+  .header .headline { font-size: 10.5pt; font-weight: 600; color: #1f2937; margin-top: 2px; }
+  .header .contact { font-size: 9.4pt; color: #374151; margin-top: 4px; }
+  h2 { font-size: 11pt; font-weight: 700; text-transform: uppercase; letter-spacing: 0.6px; color: #000; border-bottom: 1px solid #374151; padding-bottom: 2px; margin-top: 11px; margin-bottom: 6px; }
+  p { margin-bottom: 6px; text-align: left; }
+  .item { margin-bottom: 7px; }
+  .item-head { display: flex; justify-content: space-between; font-weight: 700; font-size: 10.2pt; color: #000; }
+  .item-sub { font-style: italic; font-size: 9.6pt; color: #374151; margin-bottom: 3px; }
+  ul { margin-left: 17px; margin-bottom: 4px; }
+  li { margin-bottom: 2.5px; }
+  .skills-line { margin-bottom: 3.5px; }
+  .skills-line strong { color: #000; }
+  .print-banner { background: #111827; color: #fff; padding: 10px 16px; text-align: center; font-size: 10pt; margin-bottom: 14px; border-radius: 6px; }
+  .print-banner button { background: #10b981; color: #fff; border: none; padding: 6px 14px; font-weight: 700; border-radius: 4px; cursor: pointer; margin-left: 10px; }
+  @media print { .print-banner { display: none !important; } }
+</style>
+</head>
+<body>
+  <div class="print-banner">
+    100% ATS-Approved Standard Resume Ready — Click to Save as PDF or Print:
+    <button onclick="window.print()">Save as PDF / Print</button>
+  </div>
+
+  <div class="header">
+    <h1>KAMAL ASHRAF</h1>
+    <div class="headline">Software &amp; Web Developer | Retail &amp; Operations Manager | E-Commerce &amp; UI/UX Specialist</div>
+    <div class="contact">
+      Chishtian, Punjab, Pakistan | Phone: +92-346-177-1158 | Email: OfficialitsRexxtaR@gmail.com | Portfolio: https://itsrexxtar.github.io/
+    </div>
+  </div>
+
+  <h2>Professional Summary</h2>
+  <p>Multi-disciplinary Software &amp; Web Developer, Retail Pharmacy Operations &amp; POS Manager, International E-Commerce Consultant, Agribusiness Manager, and Android Application Developer with 7+ years of experience. Proven track record architecting offline-first Windows POS systems (Python 3.13, PyQt6, SQLite WAL) engineered for low-RAM environments (&lt;1 GB RAM), migrating legacy enterprise Microsoft SQL Server databases, building native Android utilities, managing daily retail pharmacy operations and inventory, and delivering full-cycle web, e-commerce, social media, and brand design solutions for multiple international clients across North America, Europe, and Australia.</p>
+
+  <h2>Core Competencies</h2>
+  <div class="skills-line"><strong>Desktop, Database &amp; Systems Engineering:</strong> Python 3.13, PyQt6, SQLAlchemy, SQLite 3.50 (WAL Mode), Microsoft SQL Server (.mdf/.ldf Migration), Multi-Terminal LAN Architecture, Role-Based Access Control (RBAC), Cryptographic Integrity &amp; Anti-Tamper Protection, Thermal &amp; A4 Print Engines, Low-RAM Optimization.</div>
+  <div class="skills-line"><strong>Mobile Application Development:</strong> Native Android App Architecture, Multi-Threaded Download Engines, Floating Overlay Triggers, Offline-First Local Storage, Ad-Free &amp; Privacy-First UX.</div>
+  <div class="skills-line"><strong>Web Development, Cloud &amp; E-Commerce:</strong> WordPress, Shopify, WooCommerce, Wix, Webflow, GoDaddy Infrastructure &amp; DNS Management, JavaScript (ES6+), HTML5/CSS3, Responsive Web Design, Technical SEO, Social Media Management &amp; Digital Marketing.</div>
+  <div class="skills-line"><strong>AI, Data &amp; Blockchain Foundations:</strong> Artificial Intelligence (PIAIC AIC), Blockchain Fundamentals (PIAIC BCC), ETL Data Migration Pipelines, Cryptographic Hash Verification.</div>
+  <div class="skills-line"><strong>UI/UX &amp; Graphic Design:</strong> Adobe Creative Suite (Photoshop, Illustrator, InDesign, After Effects), Qt Style Sheets (QSS), Liquid Glass &amp; Modern Interface Design, Brand Identity &amp; Logo Design, Typography, Color Theory.</div>
+  <div class="skills-line"><strong>Retail &amp; Agribusiness Operations:</strong> Pharmacy Operations &amp; POS Administration, Purchasing &amp; Inventory Control (GRN), Sales &amp; Cash Counter Reconciliation, Agricultural Land &amp; Farm Operations Management.</div>
+
+  <h2>Key Software &amp; Engineering Projects</h2>
+  <div class="item">
+    <div class="item-head"><span>ItsRexxtaR POS — Pharmacy &amp; Retail Management System</span><span>2026 – Present</span></div>
+    <div class="item-sub">Lead Architect &amp; Developer | Python 3.13, PyQt6, SQLite 3.50 (WAL Mode)</div>
+    <ul>
+      <li>Architected and packaged a multi-terminal Windows desktop point-of-sale and inventory management system tailored for retail pharmacies, optimized to run smoothly on low-RAM hardware (&lt;1 GB RAM) with zero main-thread UI lag.</li>
+      <li>Implemented granular Role-Based Access Control (RBAC) across Super Admin, Manager, and Cashier tiers, reinforced by cryptographic ledger integrity, audit logging, and anti-tamper copy protection.</li>
+      <li>Developed automated migration pipelines (mdf_to_db.py, migrate_sqlserver.py) to convert legacy Microsoft SQL Server (.mdf/.ldf) databases into normalized SQLite schemas without data loss.</li>
+    </ul>
+  </div>
+  <div class="item">
+    <div class="item-head"><span>ItsRexxtaR Downloader — Android Media Utility (com.itsrexxtar.premium)</span><span>2026 – Present</span></div>
+    <div class="item-sub">Creator &amp; Android Developer</div>
+    <ul>
+      <li>Built an ad-free, login-free Android media downloader featuring multi-threaded download acceleration, local profile management, and a floating circular overlay download trigger.</li>
+    </ul>
+  </div>
+  <div class="item">
+    <div class="item-head"><span>Transparent Desktop System Monitor</span><span>2026</span></div>
+    <div class="item-sub">Desktop UI/UX &amp; Systems Developer</div>
+    <ul>
+      <li>Designed a lightweight Windows desktop monitoring widget featuring a transparent liquid-glass aesthetic, hardware-accelerated animations, taskbar pinning, and real-time telemetry (network speeds, CPU/RAM, battery, process manager, and bloatware detector).</li>
+    </ul>
+  </div>
+
+  <h2>Professional Experience</h2>
+  <div class="item">
+    <div class="item-head"><span>Pharmacy Operations &amp; POS Manager — Health Care Pharmacy</span><span>Ongoing</span></div>
+    <div class="item-sub">Chishtian, Pakistan</div>
+    <ul>
+      <li>Manage end-to-end daily retail pharmacy operations including POS system administration, inventory procurement, supplier purchasing, sales monitoring, and daily cash counter reconciliation.</li>
+      <li>Deployed and maintain the custom ItsRexxtaR POS platform to streamline Goods Received Notes (GRN), batch/expiry tracking, and automated profit-margin safeguards.</li>
+    </ul>
+  </div>
+  <div class="item">
+    <div class="item-head"><span>Founder &amp; International Web, E-Commerce &amp; Design Consultant — itsRexxtaR</span><span>2019 – Present</span></div>
+    <div class="item-sub">Chishtian, Pakistan (Serving International Clients Across the US, Canada, Australia &amp; Europe)</div>
+    <ul>
+      <li>Deliver full-cycle website development, e-commerce store administration, domain/DNS setup, brand identity/logo design, and social media management for global businesses via Fiverr and direct consulting.</li>
+      <li><strong>Selected International Client Engagements:</strong> Ruben Restaurant Supplies (B2B foodservice cataloging &amp; branding); Fernando Martinez Golf (FernandoMartinezgolf.com coaching web platform); Ray's Renovation (luxury architectural renovation site &amp; branding); BrusH France (e-commerce operations for 5,000+ oral-care customers); Save LA River Open Space (SaveLARiverOpenSpace.org environmental advocacy platform); KCT Europe (luxury kitchen, cabinet &amp; tiles digital storefront); Autopack (industrial packaging machinery web infrastructure); Indian Bazaar (full-scale online grocery &amp; FMCG store management).</li>
+    </ul>
+  </div>
+  <div class="item">
+    <div class="item-head"><span>Mobile Application Developer (Android) — itsRexxtaR Mobile Systems</span><span>Ongoing</span></div>
+    <div class="item-sub">Chishtian, Pakistan</div>
+    <ul>
+      <li>Architect and maintain native Android utility applications engineered for multi-threaded media downloading, floating overlay triggers, and privacy-first offline storage.</li>
+    </ul>
+  </div>
+  <div class="item">
+    <div class="item-head"><span>Agricultural Land Owner &amp; Farm Manager</span><span>Ongoing</span></div>
+    <div class="item-sub">Chishtian, Punjab, Pakistan</div>
+    <ul>
+      <li>Independently manage, cultivate, and oversee family-owned agricultural land operations including crop planning, irrigation scheduling, input procurement, tractor operations, and harvest logistics.</li>
+    </ul>
+  </div>
+
+  <h2>Education &amp; Specialized Training</h2>
+  <div class="item">
+    <div class="item-head"><span>Master of Arts (MA) in International Relations</span><span>2022 – 2023</span></div>
+    <div class="item-sub">University of Lakki Marwat, Khyber Pakhtunkhwa, Pakistan — Completed with high academic standing; commended for English writing, critical analysis, and independent research.</div>
+  </div>
+  <div class="item">
+    <div class="item-head"><span>Presidential Initiative for Artificial Intelligence &amp; Computing (PIAIC)</span><span>2020</span></div>
+    <div class="item-sub">Lahore Campus, Pakistan — Artificial Intelligence (AIC, Quarter Q1, Batch 8) &amp; Blockchain (BCC, Quarter Q1, Batch 37).</div>
+  </div>
+  <div class="item">
+    <div class="item-head"><span>Bachelor of Science (BSc) in Computer Science</span><span>2017</span></div>
+    <div class="item-sub">The Islamia University of Bahawalpur, Pakistan — Focus on software engineering, database systems, algorithms, and computer architecture.</div>
+  </div>
+
+  <h2>Certifications &amp; Additional Information</h2>
+  <p><strong>Languages:</strong> English (IELTS Band 6.5 — strong professional written and spoken fluency), Urdu (Native), Punjabi (Native).</p>
+  <p><strong>Practical Skills:</strong> Valid Driving Skills (Car &amp; Agricultural Tractor Operations), Basic Electrical Maintenance &amp; Troubleshooting, Cash &amp; Inventory Reconciliation.</p>
+  <p><strong>References:</strong> Available upon request (Academic references on file from Department of Political Science, University of Lakki Marwat).</p>
+  <script>window.onload = function() { setTimeout(function(){ window.print(); }, 350); };<\/script>
+</body>
+</html>`;
+
+      const euHtml = `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Kamal_Ashraf_European_Union_Europass_CV_2026</title>
+<style>
+  @page { size: A4; margin: 12mm 14mm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', 'Arial', sans-serif; color: #1e293b; background: #fff; font-size: 9.8pt; line-height: 1.42; }
+  .eu-banner { display: flex; justify-content: space-between; align-items: center; border-bottom: 3px solid #003399; padding-bottom: 10px; margin-bottom: 12px; }
+  .eu-tag { background: #003399; color: #ffcc00; font-weight: 800; font-size: 9pt; padding: 4px 10px; border-radius: 4px; letter-spacing: 0.8px; display: inline-block; margin-bottom: 5px; }
+  .eu-name { font-size: 20pt; font-weight: 800; color: #003399; letter-spacing: -0.3px; }
+  .eu-role { font-size: 10pt; font-weight: 600; color: #334155; }
+  .eu-contact { text-align: right; font-size: 8.8pt; color: #334155; line-height: 1.5; }
+  .eu-row { display: grid; grid-template-columns: 165px 1fr; gap: 14px; margin-bottom: 11px; border-bottom: 1px solid #e2e8f0; padding-bottom: 9px; }
+  .eu-left { font-weight: 700; color: #003399; text-transform: uppercase; font-size: 8.6pt; letter-spacing: 0.5px; text-align: right; padding-top: 2px; border-right: 2px solid #003399; padding-right: 10px; }
+  .eu-right h3 { font-size: 10.2pt; font-weight: 700; color: #0f172a; }
+  .eu-meta { font-size: 8.8pt; color: #003399; font-weight: 600; margin-bottom: 3px; }
+  ul { margin-left: 16px; margin-top: 3px; }
+  li { margin-bottom: 2.5px; }
+  table.cefr { width: 100%; border-collapse: collapse; margin-top: 5px; font-size: 8.5pt; }
+  table.cefr th, table.cefr td { border: 1px solid #cbd5e1; padding: 4px 6px; text-align: center; }
+  table.cefr th { background: #eff6ff; color: #003399; font-weight: 700; }
+  .print-banner { background: #003399; color: #fff; padding: 10px 16px; text-align: center; font-size: 10pt; margin-bottom: 14px; border-radius: 6px; }
+  .print-banner button { background: #ffcc00; color: #003399; border: none; padding: 6px 14px; font-weight: 800; border-radius: 4px; cursor: pointer; margin-left: 10px; }
+  @media print { .print-banner { display: none !important; } }
+</style>
+</head>
+<body>
+  <div class="print-banner">
+    European Union (Europass-Style) Curriculum Vitae Ready — Save as PDF or Print:
+    <button onclick="window.print()">Save as PDF / Print</button>
+  </div>
+
+  <div class="eu-banner">
+    <div>
+      <span class="eu-tag">EUROPEAN UNION CURRICULUM VITAE</span>
+      <div class="eu-name">KAMAL ASHRAF</div>
+      <div class="eu-role">Software &amp; Web Developer • Operations &amp; POS Manager • E-Commerce Specialist</div>
+    </div>
+    <div class="eu-contact">
+      <strong>Address:</strong> Chishtian, Punjab, Pakistan<br>
+      <strong>Phone:</strong> +92-346-177-1158<br>
+      <strong>Email:</strong> OfficialitsRexxtaR@gmail.com<br>
+      <strong>Portfolio:</strong> https://itsrexxtar.github.io/
+    </div>
+  </div>
+
+  <div class="eu-row">
+    <div class="eu-left">Personal Statement</div>
+    <div class="eu-right">
+      Multi-disciplinary Software &amp; Web Developer, Retail Pharmacy Operations &amp; POS Manager, International E-Commerce Consultant, Agribusiness Manager, and Android Application Developer with 7+ years of experience. Proven track record architecting offline-first Windows POS systems (Python 3.13, PyQt6, SQLite WAL) engineered for low-RAM environments (&lt;1 GB RAM), migrating legacy enterprise SQL Server databases, building native Android utilities, and delivering full-cycle web, e-commerce, and brand design solutions for international clients across Europe, North America, and Australia.
+    </div>
+  </div>
+
+  <div class="eu-row">
+    <div class="eu-left">Work Experience</div>
+    <div class="eu-right">
+      <div style="margin-bottom:7px;">
+        <h3>Pharmacy Operations &amp; POS Manager</h3>
+        <div class="eu-meta">Health Care Pharmacy — Chishtian, Pakistan | Ongoing</div>
+        <ul>
+          <li>Manage end-to-end daily retail pharmacy operations including POS administration, supplier purchasing, inventory control (GRN), sales monitoring, and daily cash counter reconciliation.</li>
+          <li>Deployed and maintain custom ItsRexxtaR POS software for batch/expiry tracking and automated profit-margin safeguards.</li>
+        </ul>
+      </div>
+      <div style="margin-bottom:7px;">
+        <h3>Founder &amp; International Web, E-Commerce &amp; Design Consultant</h3>
+        <div class="eu-meta">itsRexxtaR (Serving Clients in Europe, US, Canada &amp; Australia) | 2019 – Present</div>
+        <ul>
+          <li>Deliver full-cycle web development, e-commerce administration, domain/DNS setup, brand identity design, and social media marketing for international clients.</li>
+          <li><strong>Key International Projects:</strong> BrusH (France — oral-care e-commerce serving 5,000+ customers), KCT — Kitchen, Cabinet &amp; Tiles (Europe — luxury remodeling storefront), Ruben Restaurant Supplies, Fernando Martinez Golf (FernandoMartinezgolf.com), Ray's Renovation, Save LA River Open Space (SaveLARiverOpenSpace.org), Autopack, and Indian Bazaar.</li>
+        </ul>
+      </div>
+      <div style="margin-bottom:7px;">
+        <h3>Mobile Application Developer (Android)</h3>
+        <div class="eu-meta">itsRexxtaR Mobile Systems | Ongoing</div>
+        <ul>
+          <li>Develop and maintain native Android applications including ItsRexxtaR Downloader (com.itsrexxtar.premium) with multi-threaded acceleration and floating overlay triggers.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Agricultural Land Owner &amp; Farm Manager</h3>
+        <div class="eu-meta">Independent Agribusiness Operations — Chishtian, Punjab, Pakistan | Ongoing</div>
+        <ul>
+          <li>Manage crop planning, irrigation scheduling, input procurement, tractor operations, and harvest logistics on family-owned agricultural land.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="eu-row">
+    <div class="eu-left">Software &amp; Systems Projects</div>
+    <div class="eu-right">
+      <ul>
+        <li><strong>ItsRexxtaR POS (2026 – Present):</strong> Multi-terminal Windows POS &amp; inventory system built in Python 3.13, PyQt6, and SQLite 3.50 WAL (&lt;1 GB RAM), featuring RBAC, cryptographic ledger integrity, anti-tamper protection, and automated SQL Server (.mdf/.ldf) migration pipelines.</li>
+        <li><strong>ItsRexxtaR Downloader (2026 – Present):</strong> Ad-free, login-free Android media downloader with multi-threaded acceleration and floating circular overlay trigger.</li>
+        <li><strong>Transparent Desktop System Monitor (2026):</strong> Liquid-glass Windows telemetry widget with real-time network, CPU/RAM, battery, process manager, and bloatware detector.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="eu-row">
+    <div class="eu-left">Education &amp; Training</div>
+    <div class="eu-right">
+      <div style="margin-bottom:5px;">
+        <h3>Master of Arts (MA) in International Relations</h3>
+        <div class="eu-meta">University of Lakki Marwat, Pakistan | 2022 – 2023</div>
+        <div>Completed with high academic standing; commended for English writing, critical analysis, and independent research.</div>
+      </div>
+      <div style="margin-bottom:5px;">
+        <h3>Presidential Initiative for Artificial Intelligence &amp; Computing (PIAIC)</h3>
+        <div class="eu-meta">Lahore Campus, Pakistan | 2020</div>
+        <div>Artificial Intelligence (AIC — Quarter Q1, Batch 8) &amp; Blockchain (BCC — Quarter Q1, Batch 37).</div>
+      </div>
+      <div>
+        <h3>Bachelor of Science (BSc) in Computer Science</h3>
+        <div class="eu-meta">The Islamia University of Bahawalpur, Pakistan | 2017</div>
+        <div>Core focus on software engineering, database systems, algorithms, and computer architecture.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="eu-row">
+    <div class="eu-left">Language Skills (CEFR)</div>
+    <div class="eu-right">
+      <div><strong>Mother Tongue(s):</strong> Urdu, Punjabi</div>
+      <table class="cefr">
+        <thead>
+          <tr><th>Language</th><th>Certification</th><th>Listening</th><th>Reading</th><th>Spoken Interaction</th><th>Writing</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>English</strong></td><td>IELTS Band 6.5</td><td>B2/C1 Proficient</td><td>B2/C1 Proficient</td><td>B2/C1 Proficient</td><td>C1 Advanced</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="eu-row" style="border-bottom:none;">
+    <div class="eu-left">Digital &amp; Practical Skills</div>
+    <div class="eu-right">
+      <p><strong>Digital &amp; Engineering:</strong> Python 3.13, PyQt6, SQLAlchemy, SQLite 3.50 WAL, MS SQL Server Migration, Android App Dev, WordPress, Shopify, WooCommerce, Wix, Webflow, GoDaddy DNS, JS/HTML5/CSS3, Technical SEO, Adobe Creative Suite (Photoshop, Illustrator, InDesign, After Effects), QSS.</p>
+      <p style="margin-top:4px;"><strong>Driving &amp; Practical:</strong> Car &amp; Agricultural Tractor Driving, Basic Electrical Maintenance, Cash &amp; Inventory Reconciliation. <strong>References:</strong> Available upon request (Dept. of Political Science, University of Lakki Marwat).</p>
+    </div>
+  </div>
+  <script>window.onload = function() { setTimeout(function(){ window.print(); }, 350); };<\/script>
+</body>
+</html>`;
+
+      printWin.document.open();
+      printWin.document.write(format === 'eu' ? euHtml : atsHtml);
+      printWin.document.close();
+      showToast(format === 'eu' ? 'European Union CV generated!' : '100% ATS-Approved CV generated!');
     }
 
     function copyFullCV() {
       const cvText = `KAMAL ASHRAF
 Software & Web Developer | Retail & Operations Manager | E-Commerce & UI/UX Specialist
-Chishtian, Punjab, Pakistan | Phone: +92-346-177-1158 | Email: officialitsrexxtar@gmail.com | Brand/Portfolio: itsRexxtaR (https://itsrexxtar.github.io/)
+Chishtian, Punjab, Pakistan | Phone: +92-346-177-1158 | Email: OfficialitsRexxtaR@gmail.com | Brand/Portfolio: itsRexxtaR (https://itsrexxtar.github.io/)
 
 PROFESSIONAL SUMMARY
-Multi-disciplinary Software & Web Developer, Retail Pharmacy Operations & POS Manager, International E-Commerce Consultant, Agribusiness Manager, and Mobile Hardware Specialist with 7+ years of experience. Proven track record architecting offline-first Windows POS systems (Python, PyQt6, SQLite WAL) engineered for low-RAM environments, migrating legacy enterprise SQL Server databases, managing daily pharmacy operations and inventory, and delivering full-cycle web, e-commerce, social media, and brand design solutions for international clients across North America, Europe, and Australia. Combines strong computer science fundamentals with postgraduate analytical research, hands-on hardware diagnostics, and practical operational leadership.`;
-      copyText(cvText, 'Resume header & summary copied to clipboard!');
+Multi-disciplinary Software & Web Developer, Retail Pharmacy Operations & POS Manager, International E-Commerce Consultant, Agribusiness Manager, and Android Application Developer with 7+ years of experience. Proven track record architecting offline-first Windows POS systems (Python, PyQt6, SQLite WAL) engineered for low-RAM environments, migrating legacy enterprise SQL Server databases, building native Android utilities, managing daily pharmacy operations and inventory, and delivering full-cycle web, e-commerce, social media, and brand design solutions for international clients across North America, Europe, and Australia.
+
+EDUCATION & SPECIALIZED TRAINING
+- Master of Arts (MA) in International Relations — University of Lakki Marwat, Pakistan (2022 – 2023)
+- Presidential Initiative for Artificial Intelligence & Computing (PIAIC), Lahore Campus (2020): Artificial Intelligence (AIC, Q1, Batch 8) & Blockchain (BCC, Q1, Batch 37)
+- Bachelor of Science (BSc) in Computer Science — The Islamia University of Bahawalpur, Pakistan (2017)`;
+      copyText(cvText, 'Complete Resume text copied to clipboard!');
     }
 
     /* =========================================================
-       5. CLIPBOARD & TOAST UTILITY
+       9. CLIPBOARD & TOAST UTILITY
     ========================================================= */
     function copyText(text, message) {
       if (navigator.clipboard && navigator.clipboard.writeText) {
