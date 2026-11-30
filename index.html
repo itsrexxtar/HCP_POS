@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kamal Ashraf | itsRexxtaR — Software Architect & Web Specialist</title>
+    <meta name="description" content="Portfolio of Kamal Ashraf (itsRexxtaR) — Software Architect, Full-Stack Web Developer, Retail Pharmacy POS Manager & International E-Commerce Consultant.">
+    <script src="https://tailwindcss.com"></script>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Space Grotesk', 'sans-serif'],
+                    },
+                    colors: {
+                        dark: '#050811',
+                        card: 'rgba(17, 24, 39, 0.55)',
+                        accent: '#38bdf8',
+                        secondary: '#818cf8',
+                    },
+                    animation: {
+                        'blob': 'blob 10s infinite alternate',
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    },
+                    keyframes: {
+                        blob: {
+                            '0%': { transform: 'translate(0px, 0px) scale(1)' },
+                            '33%': { transform: 'translate(35px, -50px) scale(1.1)' },
+                            '66%': { transform: 'translate(-25px, 25px) scale(0.95)' },
+                            '100%': { transform: 'translate(0px, 0px) scale(1)' },
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-12px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #050811;
+            color: #f8fafc;
+            overflow-x: hidden;
+        }
+        /* Liquid Glass Effect */
+        .liquid-glass {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.06) 0%, rgba(255, 255, 255, 0.015) 100%);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border: 1px solid rgba(255, 255, 255, 0.09);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.45);
+        }
+        .liquid-glass-hover {
+            transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .liquid-glass-hover:hover {
+            transform: translateY(-6px);
+            border-color: rgba(56, 189, 248, 0.45);
+            box-shadow: 0 18px 45px -10px rgba(56, 189, 248, 0.2);
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.09) 0%, rgba(56, 189, 248, 0.04) 100%);
+        }
+        .text-gradient {
+            background: linear-gradient(to right, #38bdf8, #818cf8, #c084fc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        /* Scroll Reveal Animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* Grid Background */
+        .bg-grid {
+            background-size: 40px 40px;
+            background-image: 
+                linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+        }
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #050811; }
+        ::-webkit-scrollbar-thumb { background: #1e293b; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #38bdf8; }
+    </style>
+</head>
+<body class="bg-grid antialiased selection:bg-sky-500 selection:text-white">
+
+    <!-- Ambient Animated Background Orbs -->
+    <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+        <div class="absolute top-[-10%] left-[-10%] w-96 h-96 bg-sky-500/20 rounded-full mix-blend-screen filter blur-[120px] animate-blob"></div>
+        <div class="absolute top-[30%] right-[-5%] w-[30rem] h-[30rem] bg-indigo-500/15 rounded-full mix-blend-screen filter blur-[130px] animate-blob" style="animation-delay: 2s;"></div>
+        <div class="absolute bottom-[-10%] left-[25%] w-96 h-96 bg-purple-500/15 rounded-full mix-blend-screen filter blur-[120px] animate-blob" style="animation-delay: 4s;"></div>
+    </div>
+
+    <!-- Floating Glass Navigation -->
+    <header class="fixed top-4 left-0 right-0 z-50 px-4">
+        <nav class="max-w-6xl mx-auto liquid-glass rounded-2xl px-6 py-3.5 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-sky-400 to-indigo-500 flex items-center justify-center font-display font-bold text-slate-950 text-lg shadow-lg shadow-sky-500/30 group-hover:scale-105 transition-transform">
+                    R
+                </div>
+                <div>
+                    <span class="font-display font-bold text-lg tracking-tight text-white">Kamal Ashraf</span>
+                    <span class="hidden sm:inline-block text-xs text-sky-400 font-medium ml-1.5 px-2 py-0.5 rounded-full bg-sky-500/10 border border-sky-500/20">@itsRexxtaR</span>
+                </div>
+            </a>
+
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+                <a href="#software" class="hover:text-sky-400 transition-colors">Software Systems</a>
+                <a href="#clients" class="hover:text-sky-400 transition-colors">Global Clients</a>
+                <a href="#experience" class="hover:text-sky-400 transition-colors">Experience</a>
+                <a href="#skills" class="hover:text-sky-400 transition-colors">Tech Stack</a>
+            </div>
+
+            <a href="#contact" class="px-4 py-2 rounded-xl bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-400 hover:to-indigo-400 text-white text-sm font-semibold shadow-lg shadow-sky-500/25 transition-all hover:scale-105">
+                Let's Talk
+            </a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative z-10 pt-36 pb-20 md:pt-44 md:pb-28 px-4">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-8 space-y-6">
+                    <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full liquid-glass text-xs font-medium text-sky-300 border border-sky-400/20">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                        <span>Available for Global Software, Web & E-Commerce Projects</span>
+                    </div>
+
+                    <h1 class="font-display text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight leading-[1.08]">
+                        Architecting <span class="text-gradient">Resilient Software</span> & Global Digital Brands.
+                    </h1>
+
+                    <p class="text-slate-300 text-lg sm:text-xl max-w-2xl leading-relaxed font-light">
+                        I’m <strong class="text-white font-semibold">Kamal Ashraf (itsRexxtaR)</strong> — a Software & Web Developer, Retail Pharmacy POS Manager, and International E-Commerce Consultant with <strong class="text-sky-400 font-medium">7+ years of experience</strong> serving clients across North America, Europe, Australia, and Pakistan.
+                    </p>
+
+                    <div class="flex flex-wrap items-center gap-4 pt-2">
+                        <a href="#software" class="px-7 py-3.5 rounded-xl bg-white text-slate-950 font-semibold text-sm hover:bg-sky-50 transition-all shadow-xl shadow-white/10 flex items-center gap-2">
+                            <span>Explore Engineering Work</span>
+                            <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </a>
+                        <a href="#clients" class="px-7 py-3.5 rounded-xl liquid-glass text-white font-semibold text-sm hover:border-sky-400/40 transition-all flex items-center gap-2">
+                            <span>International Portfolio</span>
+                            <i class="fa-solid fa-globe text-sky-400 text-xs"></i>
+                        </a>
+                    </div>
+
+                    <!-- Location & Verification Badge Bar -->
+                    <div class="pt-4 flex flex-wrap items-center gap-6 text-xs text-slate-400">
+                        <div class="flex items-center gap-2">
+                            <i class="fa-solid fa-location-dot text-sky-400"></i>
+                            <span>HQ: Chishtian, Punjab, Pakistan</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <i class="fa-solid fa-earth-americas text-indigo-400"></i>
+                            <span>Serving US, Canada, France, Europe & Australia</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Floating Glass Telemetry Card -->
+                <div class="lg:col-span-4 animate-float">
